@@ -7,9 +7,5 @@ data/*.auth-token
 data/home.rl
 spike/_live_store/
 server.log
-data/home/.relate.lock
-data/home/.relate.writer
-data/home/wal/.relate.lock
-data/home/wal/.relate.writer
 spike/_diag_store/
 *.bak
