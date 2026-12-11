@@ -9,3 +9,6 @@ spike/_live_store/
 server.log
 spike/_diag_store/
 *.bak
+server.err
+server.out
+sensors.json

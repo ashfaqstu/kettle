@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#24202b"><title>Kettle sensor</title><link rel="stylesheet" href="/static/style.css">
+<style>
+  body{background:var(--night);color:#fff}
+  .app{padding-bottom:30px}
+  .meter{height:16px;border-radius:999px;background:#3a3443;overflow:hidden;margin:14px 0 6px}
+  .meter i{display:block;height:100%;width:0;background:var(--amber);transition:width .15s}
+  .dark{background:#2f2a37;color:#fff;box-shadow:none}
+  .dark .muted,.dark .tiny{color:#bdb6c7}
+  video{display:none}
+  .peek{width:100%;border-radius:22px;margin-top:12px;filter:blur(10px) saturate(.4);opacity:.6}
+  select{font:inherit;font-weight:800;border:0;border-radius:999px;padding:14px 16px;width:100%;background:#fff;color:var(--ink)}
+</style></head>
+<body><div class="app">
+  <div class="top"><div><div class="date" style="color:#bdb6c7">Kettle</div><div class="hi">Room sensor</div></div>
+    <div class="av" style="background:var(--amber)">☕</div></div>
+  <div class="hero ok" style="margin-top:0"><div class="deco"></div><div class="mug">📷</div>
+    <span class="kicker">Turn any old phone or laptop into a sensor</span>
+    <h1 id="title">Put me where<br>Mum moves</h1>
+    <p id="sub">I only notice <b>movement</b>. Frames stay on this device and are thrown away. Nothing is recorded or sent.</p></div>
+  <div class="card dark"><h3>This sensor is in the…</h3>
+    <select id="room"><option>Kitchen</option><option value="LivingRoom">Living room</option><option>Bathroom</option>
+      <option>Bedroom</option><option value="DiningRoom">Dining room</option></select>
+    <div style="height:12px"></div>
+    <button class="go teal" id="start">Start sensing <span class="arrow">▶</span></button>
+    <div class="meter"><i id="lvl"></i></div>
+    <p class="tiny" id="status">Not started.</p>
+    <canvas id="peek" class="peek" width="160" height="120"></canvas>
+  </div>
+  <div class="card dark"><h3>Front door</h3><p class="tiny" style="margin-bottom:10px">No door sensor? Tap when the front door opens.</p>
+    <button class="ghost" id="door" style="background:transparent;color:#fff;border-color:#4a4356">Front door opened</button></div>
+  <video id="v" playsinline muted></video>
+</div>
+<script type="module">
+import { post, $ } from '/static/common.js';
+const v = $('#v'), c = $('#peek'), g = c.getContext('2d', { willReadFrequently: true });
+let prev = null, lastSent = 0, running = false;
+const EVERY_MS = 8000, SENS = 0.012;
+$('#start').onclick = async () => {
+  if (running) return;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ video: { width: 320, height: 240, facingMode: 'environment' }, audio: false });
+    v.srcObject = stream; await v.play();
+  } catch (e) { $('#status').textContent = 'Camera not available: ' + e.message + ' (on a phone, open this page over HTTPS or from this computer).'; return; }
+  const room = $('#room').value;
+  const dev = /Mobi|Android|iPhone/.test(navigator.userAgent) ? 'phone' : 'laptop';
+  const r = await post('/api/live', { kind: 'browser', room, device: dev });
+  if (!r.ok) { $('#status').textContent = r.msg; return; }
+  running = true;
+  $('#title').innerHTML = `Watching the<br>${$('#room').selectedOptions[0].text.toLowerCase()}`;
+  $('#start').innerHTML = 'Sensing… <span class="arrow">●</span>';
+  tick();
+};
+$('#door').onclick = async () => {
+  const r = await post('/api/event', { room: 'OutsideDoor', value: 'OPEN' });
+  $('#status').textContent = r.ok ? 'Front door noted.' : r.msg;
+};
+function tick() {
+  g.drawImage(v, 0, 0, 160, 120);
+  const d = g.getImageData(0, 0, 160, 120).data;
+  const cur = new Uint8Array(160 * 120);
+  for (let i = 0, j = 0; i < d.length; i += 4, j++) cur[j] = (d[i] * 3 + d[i + 1] * 6 + d[i + 2]) / 10;
+  if (prev) {
+    let moved = 0;
+    for (let j = 0; j < cur.length; j++) if (Math.abs(cur[j] - prev[j]) > 22) moved++;
+    const ratio = moved / cur.length;
+    $('#lvl').style.width = Math.min(100, ratio * 1500) + '%';
+    const now = Date.now();
+    if (ratio > SENS && now - lastSent > EVERY_MS) {
+      lastSent = now;
+      post('/api/event', { room: $('#room').value, value: 'ON' }).then(r => {
+        $('#status').textContent = r.ok ? `Movement sent at ${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}` : r.msg;
+      });
+    }
+  }
+  prev = cur;
+  setTimeout(() => requestAnimationFrame(tick), 150);
+}
+</script></body></html>

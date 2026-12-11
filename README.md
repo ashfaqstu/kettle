@@ -6,6 +6,8 @@ Kettle learns the shape of an older person's normal day from simple home sensors
 
 ![The case on four phones: Mum, her son, the neighbour, the daughter far away](docs/img/4-one-person-is-going.png)
 
+<p><img src="docs/img/app-today.png" width="23%"> <img src="docs/img/app-timeline.png" width="23%"> <img src="docs/img/app-circle.png" width="23%"> <img src="docs/img/sensor.png" width="23%"></p>
+
 ## Use case
 
 - **26%** of US adults 65+ live alone ([Pew Research, 2025](https://www.pewresearch.org/short-reads/2025/12/04/a-smaller-share-of-older-us-adults-live-alone-today-than-in-1990/)).
@@ -56,7 +58,7 @@ Kettle learns the shape of an older person's normal day from simple home sensors
 
 ## Setup and run
 
-**Prerequisites:** Python 3.11+. Nothing else: no API key, no sensors, no Docker, no download. The demo data is in the repo.
+**Prerequisites:** Python 3.11+. There is no API key and no account, and nothing leaves the house.
 
 ```bash
 git clone https://github.com/ashfaqstu/kettle && cd kettle
@@ -64,19 +66,30 @@ git clone https://github.com/ashfaqstu/kettle && cd kettle
 # or by hand:
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt      # macOS/Linux: .venv/bin/python
-.venv/Scripts/python -m kettle demo
+.venv/Scripts/python -m kettle start --lan
 ```
 
-The browser opens **http://127.0.0.1:8780** after about 15 s while the replay loads. It shows four phones: Mum, Rahim (son, 1.5 km, has a key), Nadia (neighbour upstairs, has a key) and Sara (daughter in another city, no key).
+Open **http://127.0.0.1:8780** and pick who you are: **Mum** (her calm screen), **Rahim** (son, has a key), **Nadia** (neighbour, has a key) or **Sara** (daughter far away). With `--lan`, each family member opens their own screen on their phone over the same Wi-Fi, for example `http://<computer>:8780/phone/rahim`, and can add it to the home screen.
 
-**A 2-minute judge path:**
-1. **"An ordinary real morning"** is already playing. The kitchen shows up around 07:03, and nothing happens. That is the point: no false alarm.
-2. Pick **"She doesn't get up"** and press **Play**. It's a real day, with everything after 06:00 removed (the badge says SCRIPTED).
-   - At 07:54 Mum's phone asks *"Are you all right?"*.
-   - 10 minutes later Nadia (39 m away) is asked, then Rahim.
-   - The reason is on every phone: *"On 20 of the last 20 weekdays she was in the kitchen by 07:33…"*
-3. Press **"Race: both press I'm going"**. One wins, and the other is told who is already going. Then press *"I'm with Mum: she's fine"* on the winner's phone.
-4. Pick **"Quiet after the bathroom"**. After 45 minutes of stillness following the bathroom (her own longest in 28 days was 16 minutes), the case opens. Tap **"I'm fine"** on Mum's phone and nobody is bothered.
+### Three ways to give Kettle its senses
+
+| | How | What Kettle sees |
+|---|---|---|
+| **Raspberry Pi** | PIR motion sensors and a door reed switch on GPIO, listed in `sensors.json`. Kettle detects the Pi at start-up and goes live by itself. See [docs/RASPBERRY_PI.md](docs/RASPBERRY_PI.md) | motion per room, front door |
+| **Any phone or laptop** | Open **`/sensor`** on it, pick the room, press *Start sensing*. Its camera becomes a motion sensor: frames are compared on the device and thrown away, and only "movement in the kitchen at 10:42" reaches Kettle | motion in that room |
+| **No sensors yet** | Kettle opens with a **real home from the CASAS study** (one older adult living alone, Washington State University). You can watch an ordinary morning, a morning she doesn't get up, and a long stillness after the bathroom | the recorded sensors of that home |
+
+The badge on every screen always says which one is running.
+
+**Try a real alert in 3 minutes (live):**
+1. On a laptop, open `/sensor`, choose *Kitchen*, and press *Start sensing*. Wave at the camera, and Rahim's screen shows *Kitchen at 10:42*.
+2. In Rahim's **Settings**, set *When to check on Mum* to **2 min** and *Wait 1 min per step*.
+3. Leave the kitchen. After 2 quiet minutes:
+   - Mum's screen asks *"Are you all right?"*.
+   - A minute later Nadia and then Rahim are asked, with the reason.
+   - One of them taps **I'm going**. Everyone else sees who is on the way.
+
+**Try the recorded home:** open **/try** to see all four phones side by side. Pick *She doesn't get up* and press Play. This is a real day with everything after 06:00 removed, and it is labelled as such. Then press *Both press "I'm going"*: exactly one claim wins.
 
 **Explore the store with the Relate CLI** ([install](https://relatedb.ai/docs/get-started/install)). It works while Kettle is running:
 
@@ -128,8 +141,10 @@ relate --read-only=live -d data/home "MATCH (x:Day {date: date('2012-03-01')}) M
 
 ## Honest limits
 
-- **No live home in this submission.** Everything you see is a real recorded home replayed on a virtual clock. A Home Assistant WebSocket source (the next step) would feed the same `Event` stream. The engine reads only `Event(at, room, value)`, so nothing else changes.
-- **The phones are web pages** with in-page notifications, not native push.
+- **The first week uses a starter routine.** Until a home has 7 complete days of its own, Kettle judges it with the routine of the CASAS home. After that it learns from the home's own days, read back from the Relate store.
+- **The GPIO sensor path** (gpiozero) is written for a Raspberry Pi with PIR and reed sensors. The camera-as-sensor path (`/sensor`) and the recorded home are what the tests exercise.
+- **Notifications are web notifications** from the installed web app, not native app-store push.
+- **A phone's camera needs HTTPS** in the browser, so use a laptop's camera on `localhost` or a Pi with PIR sensors, or open `/sensor` through an HTTPS tunnel.
 - **Not a medical device.** Kettle doesn't detect falls; it notices when a day stops looking like hers.
 - **Commercial products** in this space exist: Howz, Caru, Alarm.com Wellness, Vayyar, pendant alarms. Kettle's difference: local-first, explains every alert from her own history, and the care-circle ladder with a transactional claim so exactly one person goes.
 

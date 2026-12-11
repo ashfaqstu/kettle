@@ -64,6 +64,11 @@ class Engine:
         self.task: asyncio.Task | None = None
         self.speed = 2.0  # virtual minutes per real second
         self.paused_by_resident = False
+        self.mode = "replay"
+        self.sensor = None
+        self.quiet_limit: int | None = None   # family setting, minutes
+        self.checkin_wait = CHECKIN_WAIT
+        self.rung_wait = RUNG_WAIT
         self.reset_state()
 
     # ---------- setup ----------
@@ -106,10 +111,101 @@ class Engine:
         self.feed: list[dict] = []
         self.running = False
 
+    # ---------- live ----------
+    async def start_live(self, sensor):
+        """Real sensors, real clock. Until this home has 7 days of its own, Kettle judges it with a starter
+        routine learned from a real older adult's home (the same one used in the evaluation)."""
+        if self.task:
+            self.task.cancel()
+        self.stop_sensor()
+        self.reset_state()
+        self.mode = "live"
+        self.sensor = sensor
+        now = datetime.now()
+        self.day = (now - timedelta(hours=4)).date()
+        own = await asyncio.to_thread(self._own_history)
+        if len(own) >= 7:
+            self.routine = learn(own[-LEARN_DAYS:])
+            hist = [f for f, _ in own[-LEARN_DAYS:]]
+            how = f"routine learned from {len(hist)} days of this home"
+        else:
+            self.routine = await asyncio.to_thread(self.routine_for, self.demo_day)
+            i = self.cd.index(self.demo_day)
+            hist = [self.feat(x) for x in self.cd[max(0, i - 28):i]]
+            how = f"starter routine ({len(own)} of 7 days of this home so far)"
+        self.usual_hours = [round(sum(sum(row[h] for row in f.hourly) for f in hist) / max(1, len(hist)), 1)
+                            for h in range(24)]
+        self.watch = Watcher(self.routine, self.day, started=now, quiet_limit=self.quiet_limit)
+        self.scenario = Scenario("live", "Live", f"LIVE · {sensor.name} · {how}", 0)
+        self.run_id = f"run-{int(time.time() * 1000)}"
+        self.s.q("MATCH (h:Home) SET h.source = $b, h.scenario = 'Live' "
+                 "CREATE (h)-[:PLAYED]->(:Run {id: $id, scenario: 'live', badge: $b, day: date($d), started: localdatetime()})",
+                 {"b": self.scenario.badge, "id": self.run_id, "d": self.day.isoformat()})
+        q: asyncio.Queue = asyncio.Queue()
+        loop = asyncio.get_running_loop()
+        sensor.start(lambda e: loop.call_soon_threadsafe(q.put_nowait, e))
+        self.running = True
+        self.now = now
+        self._feed(f"Kettle is live: {sensor.name}.", "info")
+        self.task = asyncio.create_task(self._run_live(q))
+        await self.emit()
+
+    async def _run_live(self, q: asyncio.Queue):
+        last_min = None
+        try:
+            while self.running:
+                batch = []
+                try:
+                    batch.append(await asyncio.wait_for(q.get(), timeout=1.0))
+                    while not q.empty():
+                        batch.append(q.get_nowait())
+                except asyncio.TimeoutError:
+                    pass
+                self.now = datetime.now()
+                for e in batch:
+                    self._observe(e)
+                if batch:
+                    self._write_events(batch)
+                    self._feed(f"Movement: {batch[-1].room.lower()} at {batch[-1].at:%H:%M}.", "ok") if not self.kitchen_at or batch[-1].room != "Kitchen" else None
+                m = self.now.replace(second=0, microsecond=0)
+                if m != last_min:
+                    last_min = m
+                    if not self.case and not self.paused_by_resident:
+                        v = self.watch.check(self.now)
+                        if v:
+                            self._open_case(v)
+                self._advance_case()
+                await self.emit()
+        except asyncio.CancelledError:
+            pass
+
+    def _own_history(self) -> list:
+        """Every complete past day this home recorded live (read back from the Relate store)."""
+        rows = self.s.q("MATCH (:Run {scenario: 'live'})-[:SAW]->(e:Event)-[:IN]->(r:Room) "
+                        "RETURN e.at AS at, r.name AS room, e.value AS v ORDER BY at")
+        evs = []
+        for r in rows:
+            at = r["at"].to_native() if hasattr(r["at"], "to_native") else r["at"]
+            evs.append(Event(at.replace(tzinfo=None), r["room"], r["v"]))
+        if not evs:
+            return []
+        days = split_days(evs)
+        today = (datetime.now() - timedelta(hours=4)).date()
+        rooms = rooms_of(evs)
+        return [(features(d, days[d], rooms), days[d]) for d in sorted(days) if d < today and len(days[d]) >= 30]
+
+    def stop_sensor(self):
+        s = getattr(self, "sensor", None)
+        if s:
+            s.stop()
+        self.sensor = None
+
     # ---------- run ----------
     async def start(self, scenario_id: str, d: date | None = None, speed: float | None = None):
         if self.task:
             self.task.cancel()
+        self.stop_sensor()
+        self.mode = "replay"
         d = d or self.demo_day
         if speed:
             self.speed = speed
@@ -117,7 +213,11 @@ class Engine:
         self.day = d
         self.scenario = self.scenarios(d)[scenario_id]
         self.routine = await asyncio.to_thread(self.routine_for, d)
-        self.watch = Watcher(self.routine, d)
+        i = self.cd.index(d)
+        hist = [self.feat(x) for x in self.cd[max(0, i - 28):i]]
+        self.usual_hours = [round(sum(sum(row[h] for row in f.hourly) for f in hist) / max(1, len(hist)), 1)
+                            for h in range(24)]
+        self.watch = Watcher(self.routine, d, quiet_limit=self.quiet_limit)
         # Every play is a (:Run). Events are never deleted: the store stays an append-only log, and a
         # follower replaying the WAL never meets a relationship to a deleted node (see docs/RELATE-NOTES.md).
         self.run_id = f"run-{int(time.time() * 1000)}"
@@ -217,12 +317,12 @@ class Engine:
         c = self.case
         if not c or c.state in ("CLAIMED", "CLOSED"):
             return
-        if c.state == "CHECKIN" and (self.now - c.opened_at).total_seconds() / 60 >= CHECKIN_WAIT:
+        if c.state == "CHECKIN" and (self.now - c.opened_at).total_seconds() / 60 >= self.checkin_wait:
             c.state = "NOTIFYING"
             self.s.q("MATCH (c:Case {id: $id}) SET c.state = 'NOTIFYING'", {"id": c.id})
-            c.steps.append({"at": self.now.strftime("%H:%M"), "text": f"No answer from Mum in {CHECKIN_WAIT} min."})
+            c.steps.append({"at": self.now.strftime("%H:%M"), "text": f"No answer from Mum in {self.checkin_wait} min."})
             self._next_rung()
-        elif c.state == "NOTIFYING" and c.rung_since and (self.now - c.rung_since).total_seconds() / 60 >= RUNG_WAIT:
+        elif c.state == "NOTIFYING" and c.rung_since and (self.now - c.rung_since).total_seconds() / 60 >= self.rung_wait:
             self._next_rung()
 
     def _next_rung(self):
@@ -310,12 +410,29 @@ class Engine:
             "kitchen_at": self.kitchen_at.strftime("%H:%M") if self.kitchen_at else None,
             "last_seen": {"room": self.last_seen.room, "at": self.last_seen.at.strftime("%H:%M")} if self.last_seen else None,
             "feed": self.feed[-12:],
+            "hours_usual": getattr(self, "usual_hours", []),
+            "hours_today": self._hours_today(),
+            "learned_days": r.days_used if r else 0,
+            "mode": self.mode,
+            "sensor": None if not self.sensor else {"name": self.sensor.name, "ok": getattr(self.sensor, "ok", None),
+                                                    "error": getattr(self.sensor, "error", "")},
+            "settings": {"quiet_limit": self.quiet_limit, "checkin_wait": self.checkin_wait, "rung_wait": self.rung_wait},
             "case": None if not c else {
                 "id": c.id, "kind": c.kind, "reason": c.reason, "state": c.state, "opened_at": c.opened_at.strftime("%H:%M"),
                 "asked": [p["id"] for p in c.ladder[:c.rung + 1]] if c.rung >= 0 else [],
                 "ladder": c.ladder, "claimed_by": c.claimed_by, "outcome": c.outcome, "steps": c.steps,
             },
         }
+
+    def _hours_today(self) -> list[int]:
+        """Motion events per hour today, hours 04:00..03:00, up to now."""
+        out = [0] * 24
+        if not self.watch:
+            return out
+        for e in self.watch.evs:
+            if e.is_motion:
+                out[(minutes(e.at) // 60 - 4) % 24] += 1
+        return out
 
     async def emit(self):
         snap = self.snapshot()

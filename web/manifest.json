@@ -1,0 +1,10 @@
+{
+  "name": "Kettle",
+  "short_name": "Kettle",
+  "description": "If Mum doesn't make her morning tea, someone who loves her knows.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf8e8",
+  "theme_color": "#fdf8e8",
+  "icons": [{"src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

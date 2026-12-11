@@ -22,9 +22,15 @@ engine: Engine | None = None
 @asynccontextmanager
 async def lifespan(app):
     global engine
+    from .sensors import detect
     engine = Engine(Store())
-    await engine.start("ordinary")
+    sensor = detect()                      # Raspberry Pi + sensors.json -> live GPIO sensors
+    if sensor:
+        await engine.start_live(sensor)
+    else:
+        await engine.start("ordinary")     # no sensors found: the real recorded home, so anyone can try it
     yield
+    engine.stop_sensor()
     engine.running = False
     engine.s.close()
 
@@ -36,6 +42,11 @@ app.mount("/static", StaticFiles(directory=WEB), name="static")
 @app.get("/")
 def demo():
     return FileResponse(WEB / "index.html")
+
+
+@app.get("/try")
+def try_board():
+    return FileResponse(WEB / "try.html")
 
 
 @app.get("/phone/{who}")
@@ -60,6 +71,52 @@ def scenarios():
 async def start(body: dict):
     d = date.fromisoformat(body["day"]) if body.get("day") else None
     await engine.start(body.get("scenario", "ordinary"), d, float(body.get("speed") or 0) or None)
+    return {"ok": True}
+
+
+@app.post("/api/live")
+async def go_live(body: dict):
+    """Use a camera on this computer as a motion sensor for one room (or GPIO when on a Pi)."""
+    from .sensors import BrowserSensor, WebcamSensor, detect
+    kind = body.get("kind")
+    if kind == "gpio":
+        s = detect()
+    elif kind == "browser":
+        s = BrowserSensor(room=body.get("room", "Kitchen"), device=body.get("device", "browser"))
+    else:
+        s = WebcamSensor(room=body.get("room", "Kitchen"), camera=int(body.get("camera", 0)))
+    if not s:
+        return {"ok": False, "msg": "No Raspberry Pi sensors found (sensors.json on a Pi)."}
+    await engine.start_live(s)
+    await asyncio.sleep(2.5)
+    return {"ok": s.ok is not False, "msg": getattr(s, "error", "")}
+
+
+@app.post("/api/event")
+async def sensor_event(body: dict):
+    """A browser sensor reports movement (or the door). Only the room and the time arrive here."""
+    from .sensors import BrowserSensor
+    s = engine.sensor
+    if not isinstance(s, BrowserSensor):
+        return {"ok": False, "msg": "Start the sensor first."}
+    s.event(body.get("room"), body.get("value", "ON"))
+    return {"ok": True}
+
+
+@app.get("/sensor")
+def sensor_page():
+    return FileResponse(WEB / "sensor.html")
+
+
+@app.post("/api/settings")
+async def settings(body: dict):
+    if "quiet_limit" in body:
+        engine.quiet_limit = int(body["quiet_limit"]) if body["quiet_limit"] else None
+        if engine.watch:
+            engine.watch.quiet_limit = engine.quiet_limit
+    if "quick" in body:
+        engine.checkin_wait, engine.rung_wait = (1, 1) if body["quick"] else (10, 10)
+    await engine.emit()
     return {"ok": True}
 
 

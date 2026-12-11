@@ -98,6 +98,30 @@ def test_stillness_after_bathroom_alerts(home):
     assert v and v.kind == "stillness" and "bathroom" in v.reason
 
 
+def test_family_quiet_limit_alerts_sooner_and_says_why(home):
+    days, rooms, cd = home
+    from kettle.data import Event
+    i = pick(home, 120)
+    r = learn(hist(home, i))
+    d = cd[i]
+    t0 = datetime.combine(d, datetime.min.time()) + timedelta(hours=10)
+    w = Watcher(r, d, started=t0, quiet_limit=2)
+    w.add(Event(t0, "Kitchen", "ON"))
+    assert w.check(t0 + timedelta(minutes=1)) is None
+    v = w.check(t0 + timedelta(minutes=2))
+    assert v and v.kind == "stillness" and "asked Kettle to check after 2" in v.reason
+
+
+def test_live_start_after_deadline_does_not_alarm_the_morning(home):
+    days, rooms, cd = home
+    i = pick(home, 120)
+    r = learn(hist(home, i))
+    d = cd[i]
+    started = datetime.combine(d, datetime.min.time()) + timedelta(hours=11)   # Kettle switched on at 11:00
+    w = Watcher(r, d, started=started)
+    assert w.check(started + timedelta(minutes=5)) is None
+
+
 @pytest.fixture(scope="module")
 def engine(tmp_path_factory):
     from kettle.data import ROOT

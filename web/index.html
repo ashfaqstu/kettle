@@ -1,41 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kettle · demo</title><link rel="stylesheet" href="/static/style.css"></head>
-<body><div class="hub">
-  <div class="top">
-    <div class="brand"><div class="logo">☕</div><div><h1>Kettle</h1>
-      <small>If Mum doesn't make her morning tea, someone who loves her knows, and she never has to press a button.</small></div></div>
-    <div class="controls">
-      <select id="scenario"></select>
-      <label class="tiny muted">speed <input id="speed" type="range" min="0.5" max="20" step="0.5" value="2" style="width:110px"></label>
-      <button class="btn-soft" id="start">Play</button>
-      <button class="btn-ghost" id="race" title="Rahim and Nadia press 'I'm going' at the same moment">Race: both press "I'm going"</button>
-    </div>
+<meta name="theme-color" content="#fdf8e8"><link rel="manifest" href="/static/manifest.json">
+<title>Kettle</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="wrap">
+  <div class="brand"><div class="logo">☕</div><div><h1>Kettle</h1>
+    <div class="muted">If Mum doesn't make her morning tea, someone who loves her knows.</div></div></div>
+  <h2 style="margin-top:28px;font-weight:900">Who's using Kettle?</h2>
+  <div class="people">
+    <a class="person" href="/phone/mum" style="background:var(--amber)"><div><h2>Mum</h2><p>Lives alone. Her own calm screen.</p></div><span class="open">Open →</span></a>
+    <a class="person" href="/phone/rahim" style="background:var(--teal)"><div><h2>Rahim</h2><p>Son · 1.5 km away · has a key</p></div><span class="open">Open →</span></a>
+    <a class="person" href="/phone/nadia" style="background:var(--lav)"><div><h2>Nadia</h2><p>Neighbour upstairs · has a key</p></div><span class="open">Open →</span></a>
+    <a class="person" href="/phone/sara" style="background:var(--pink)"><div><h2>Sara</h2><p>Daughter in another city</p></div><span class="open">Open →</span></a>
+    <a class="person" href="/try" style="background:var(--night)"><div><h2>Everyone at once</h2><p>All four phones side by side. Try a morning.</p></div><span class="open">Open →</span></a>
   </div>
-  <div id="badge" style="margin-top:12px"></div><div id="note"></div>
-  <div class="stage">
-    <div class="frame"><iframe src="/phone/mum"></iframe><div class="cap">Mum · lives alone · her phone</div></div>
-    <div class="frame"><iframe src="/phone/rahim"></iframe><div class="cap">Rahim · son · 1.5 km · has a key</div></div>
-    <div class="frame"><iframe src="/phone/nadia"></iframe><div class="cap">Nadia · neighbour upstairs · has a key</div></div>
-    <div class="frame"><iframe src="/phone/sara"></iframe><div class="cap">Sara · daughter · another city · no key</div></div>
-  </div>
-  <p class="honest">Data: real ambient-sensor events from one older adult living alone (CASAS home hh113, Washington State University,
-    <a href="https://zenodo.org/records/15708568">Zenodo 15708568</a>, CC BY 4.0). Scenarios marked SCRIPTED remove the real events after
-    a stated moment; nothing is invented. People, names and places are made up. Time runs on a virtual clock.</p>
-</div>
-<script type="module">
-import { live, post, $, badge, esc } from '/static/common.js';
-const sc = await (await fetch('/api/scenarios')).json();
-$('#scenario').innerHTML = sc.map(s => `<option value="${s.id}">${esc(s.title)}</option>`).join('');
-$('#start').onclick = () => post('/api/start', { scenario: $('#scenario').value, speed: $('#speed').value });
-$('#speed').oninput = () => post('/api/speed', { speed: $('#speed').value });
-$('#race').onclick = async () => {
-  const [a, b] = await Promise.all([post('/api/claim', { who: 'rahim' }), post('/api/claim', { who: 'nadia' })]);
-  alert(`Rahim: ${a.ok ? 'won the claim' : a.msg}\nNadia: ${b.ok ? 'won the claim' : b.msg}`);
-};
-live(st => {
-  $('#badge').innerHTML = badge(st) + (st.now ? ` <span class="badge" style="background:#fff;border:1px solid #e8dfd3;color:#2b2622">⏱ ${st.now} · ${esc(st.day)}</span>` : '');
-  $('#note').innerHTML = st.scenario_note ? `<div class="note">${esc(st.scenario_note)}</div>` : '';
-  if (st.scenario && $('#scenario').value !== st.scenario && !document.activeElement?.matches('select')) $('#scenario').value = st.scenario;
-});
-</script></body></html>
+  <p class="note">Open a person on your own phone: same Wi-Fi, http://&lt;this computer&gt;:8780/phone/rahim</p>
+</div></body></html>

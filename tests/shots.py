@@ -32,8 +32,8 @@ async def main():
     OUT.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as p:
         b = await p.chromium.launch(channel="chrome")
-        page = await b.new_page(viewport={"width": 1560, "height": 980})
-        await page.goto(BASE)
+        page = await b.new_page(viewport={"width": 1600, "height": 1000})
+        await page.goto(BASE + "/try")
         post("/api/start", {"scenario": "ordinary", "speed": 20})
         await wait_for(lambda s: s["kitchen_at"])
         await page.wait_for_timeout(1500)

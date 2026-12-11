@@ -27,13 +27,29 @@ def setup(full: bool = False):
     print("Ready.")
 
 
-def demo(port: int = 8780):
+def lan_ip() -> str:
+    import socket
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        s.connect(("10.255.255.255", 1))
+        return s.getsockname()[0]
+    except OSError:
+        return "127.0.0.1"
+    finally:
+        s.close()
+
+
+def demo(port: int = 8780, lan: bool = False, open_browser: bool = True):
     setup()
     import uvicorn
     url = f"http://127.0.0.1:{port}"
-    threading.Thread(target=lambda: (time.sleep(12), webbrowser.open(url)), daemon=True).start()
-    print(f"Kettle is starting. Open {url} (it opens by itself in a few seconds). Ctrl+C to stop.", flush=True)
-    uvicorn.run("kettle.server:app", host="127.0.0.1", port=port, log_level="warning")
+    if open_browser:
+        threading.Thread(target=lambda: (time.sleep(6), webbrowser.open(url)), daemon=True).start()
+    print(f"Kettle is starting at {url}  (Ctrl+C to stop)", flush=True)
+    if lan:
+        print(f"Family phones on the same Wi-Fi: http://{lan_ip()}:{port}/phone/rahim  (and /phone/mum, /phone/nadia, /phone/sara)",
+              flush=True)
+    uvicorn.run("kettle.server:app", host="0.0.0.0" if lan else "127.0.0.1", port=port, log_level="warning")
 
 
 def main(argv=None):
@@ -41,8 +57,8 @@ def main(argv=None):
     cmd = argv[0] if argv else "demo"
     if cmd == "setup":
         setup(full="--full" in argv)
-    elif cmd == "demo":
-        demo()
+    elif cmd in ("demo", "start"):
+        demo(lan="--lan" in argv, open_browser="--no-browser" not in argv)
     elif cmd == "bench":
         if not RAW_ZIP.exists():
             download()

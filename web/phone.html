@@ -1,54 +1,149 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fdf8e8"><link rel="manifest" href="/static/manifest.json">
 <title>Kettle</title><link rel="stylesheet" href="/static/style.css"></head>
-<body><div class="toast"></div><main class="screen" id="app">Loading…</main>
+<body><div class="toast"></div>
+<div class="app" id="app"></div>
+<nav class="nav">
+  <button data-tab="today" class="on" aria-label="Today"></button>
+  <button data-tab="timeline" aria-label="What happened"></button>
+  <button data-tab="circle" aria-label="Care circle"></button>
+  <button data-tab="settings" aria-label="Settings"></button>
+</nav>
 <script type="module">
-import { live, post, $, esc, badge, notify } from '/static/common.js';
+import { live, post, $, esc, av, ICON, notify, source, dayChart, COLORS } from '/static/common.js';
 const who = location.pathname.split('/').pop();
-let me = null, msg = '';
 const people = await (await fetch('/api/people')).json();
-me = people.find(p => p.id === who) || people[1];
+const me = people.find(p => p.id === who) || people.find(p => p.id === 'rahim');
+const mum = people.find(p => p.id === 'mum');
+let tab = 'today', msg = '', last = null, selRoom = 'Kitchen';
+const navIcons = { today: ICON.home, timeline: ICON.clock, circle: ICON.people, settings: ICON.gear };
+document.querySelectorAll('.nav button').forEach(b => {
+  b.innerHTML = navIcons[b.dataset.tab];
+  b.onclick = () => { tab = b.dataset.tab; document.querySelectorAll('.nav button').forEach(x => x.classList.toggle('on', x === b)); render(last); };
+});
+const km = m => m == null ? '' : m < 1000 ? `${m} m` : `${(m / 1000).toFixed(1)} km`;
+
+function hero(st) {
+  const c = st.case, active = c && c.state !== 'CLOSED';
+  if (!active) {
+    const ok = !!st.kitchen_at;
+    return `<div class="hero ${ok ? 'ok' : 'wait'}"><div class="deco"></div><div class="deco2"></div><div class="mug">${ok ? '☕' : '🌙'}</div>
+      <span class="kicker">${ICON.shield} Kettle is watching over Mum</span>
+      <h1>${ok ? 'Mum\'s morning<br>is normal' : st.paused ? 'Kettle is paused' : 'Mum\'s morning<br>hasn\'t started'}</h1>
+      <p>${ok ? `In the kitchen at ${st.kitchen_at}. She's usually there around ${st.usual_kitchen}.`
+        : st.paused ? 'Mum is away. Nobody will be alerted.' : `She's usually in the kitchen around ${st.usual_kitchen || '…'}. Nothing to worry about yet.`}</p></div>`;
+  }
+  const map = { CHECKIN: ['warn', 'Something is<br>unusual', 'Kettle is asking Mum first.'],
+    NOTIFYING: ['warn', 'Can someone<br>check on Mum?', `Asking ${esc((c.ladder.find(p => c.asked.slice(-1)[0] === p.id) || {}).name || 'the circle')} now.`],
+    CLAIMED: ['going', `${esc(c.claimed_by)} is<br>on the way`, 'Everyone else can relax.'],
+    EMERGENCY: ['urgent', 'Nobody could<br>go to Mum', 'Please call emergency services.'] };
+  const [cls, h, p] = map[c.state] || map.CHECKIN;
+  return `<div class="hero ${cls}"><div class="deco"></div><div class="deco2"></div><div class="mug">${c.state === 'CLAIMED' ? '🚶' : c.state === 'EMERGENCY' ? '🚑' : '☕'}</div>
+    <span class="kicker">${ICON.bell} since ${c.opened_at}</span><h1>${h}</h1><p>${p}</p></div>`;
+}
+
+function tiles(st) {
+  const last = st.last_seen;
+  return `<div class="tiles">
+    <div class="tile"><div class="b amber">${ICON.sun}</div><div class="n">${st.kitchen_at || '–'}</div><div class="l">kitchen</div></div>
+    <div class="tile"><div class="b teal">${ICON.clock}</div><div class="n">${st.usual_kitchen || '–'}</div><div class="l">usually</div></div>
+    <div class="tile"><div class="b lav">${ICON.pin}</div><div class="n" style="white-space:normal;font-size:${last ? 16 : 22}px">${last ? esc(last.room.replace(/([a-z])([A-Z])/g, '$1 $2')) : '–'}</div><div class="l">${last ? 'at ' + last.at : 'last seen'}</div></div>
+  </div>`;
+}
+
+function actionCard(st, first = false) {
+  const c = st.case;
+  if (!c || c.state === 'CLOSED') {
+    return c ? `<div class="card"><h3>Last check <span class="tag">done</span></h3><p>${esc(c.outcome === 'resident_ok' ? 'Mum said she was fine.' : (c.claimed_by || '') + ' went over: ' + c.outcome)}</p></div>` : '';
+  }
+  let act;
+  if (c.state === 'CLAIMED') {
+    act = c.claimed_by === me.name
+      ? `<button class="go teal" id="fine">She's fine <span class="arrow">✓</span></button><div style="height:10px"></div>
+         <button class="ghost" id="help">She needs help</button>`
+      : `<div class="who">${av(people.find(p => p.name === c.claimed_by) || me, 'sm')}<div class="grow"><b>${esc(c.claimed_by)}</b><br><span class="tiny muted">is going to Mum</span></div><span class="tag">on the way</span></div>`;
+  } else if (me.has_key) {
+    const asked = c.asked.includes(me.id);
+    act = `<button class="go" id="go">I'm going <span class="arrow">→</span></button>
+      <p class="tiny muted" style="margin-top:10px">${asked ? 'Kettle asked you: you\'re the closest with a key.' : 'You have a key, so you can go even before you\'re asked.'}</p>`;
+  } else {
+    act = `<p class="tiny muted">You don't have a key. Kettle is asking ${esc(c.ladder.map(p => p.name).join(', then '))}. You'll see who goes.</p>`;
+  }
+  if (c.state === 'EMERGENCY') act = `<a href="tel:999"><button class="go pink">Call emergency services <span class="arrow">☎</span></button></a><div style="height:10px"></div>` + act;
+  return `<div class="card ${first ? 'first' : ''}"><h3>Why Kettle is asking <span class="tag ${c.state === 'EMERGENCY' ? 'pink' : 'amber'}">${c.kind === 'morning' ? 'morning' : 'stillness'}</span></h3>
+    <div class="why">${esc(c.reason)}</div>${act}${msg ? `<p class="tiny" style="margin-top:8px"><b>${esc(msg)}</b></p>` : ''}</div>`;
+}
+
+function today(st) {
+  const active = st.case && st.case.state !== 'CLOSED';
+  return hero(st) + (active ? actionCard(st, true) + tiles(st).replace('class="tiles"', 'class="tiles" style="margin-top:14px"') : tiles(st) + actionCard(st)) +
+    `<div class="card"><h3>Today vs her usual day <span class="pill soft">${st.learned_days} days learned</span></h3>${dayChart(st)}</div>` + source(st);
+}
+
+function timeline(st) {
+  const c = st.case;
+  const steps = c ? c.steps.map(s => `<li class="${/fine|going/.test(s.text) ? 'ok' : /emergency/i.test(s.text) ? 'urgent' : 'warn'}"><b>${s.at}</b>${esc(s.text)}</li>`).join('') : '';
+  const feed = st.feed.slice().reverse().map(f => `<li class="${f.tone}"><b>${f.at}</b>${esc(f.text)}</li>`).join('');
+  return `<div class="top" style="padding-top:26px"><div><div class="date">${esc(st.day || '')}</div><div class="hi" style="font-size:28px">What happened</div></div></div>
+    ${c ? `<div class="card"><h3>This check <span class="tag ${c.state === 'CLOSED' ? '' : 'amber'}">${c.state.toLowerCase()}</span></h3><ul class="tl">${steps}</ul></div>` : ''}
+    <div class="card"><h3>Today at Mum's</h3><ul class="tl">${feed || '<li>Quiet so far.</li>'}</ul></div>`;
+}
+
+function circle(st) {
+  const c = st.case;
+  return `<div class="top" style="padding-top:26px"><div><div class="date">Who can help Mum</div><div class="hi" style="font-size:28px">Care circle</div></div></div>
+    <div class="card"><h3>In order Kettle asks <span class="pill">${ICON.key} key</span></h3>
+    ${people.filter(p => p.id !== 'mum').sort((a, b) => (b.has_key - a.has_key) || a.metres - b.metres).map(p => `
+      <div class="who">${av(p, 'sm')}<div class="grow"><b>${esc(p.name)}${p.id === me.id ? ' (you)' : ''}</b><br><span class="tiny muted">${esc(p.role)} · ${km(p.metres)}</span></div>
+      ${p.has_key ? '<span class="tag">has a key</span>' : '<span class="tag lav">kept informed</span>'}
+      ${c && c.claimed_by === p.name ? '<span class="tag amber">going</span>' : ''}</div>`).join('')}</div>
+    <div class="card"><h3>Mum</h3><div class="who">${av(mum, 'sm')}<div class="grow"><b>Mum</b><br><span class="tiny muted">lives alone · always asked first</span></div><span class="tag pink">first</span></div></div>`;
+}
+
+function settings(st) {
+  const perm = window.Notification ? Notification.permission : 'unsupported';
+  return `<div class="top" style="padding-top:26px"><div><div class="date">${esc(me.name)}</div><div class="hi" style="font-size:28px">Settings</div></div></div>
+    <div class="card"><h3>Notifications</h3><p class="tiny muted" style="margin-bottom:12px">Kettle tells you only when Mum's day is very different from her usual, or when someone is going.</p>
+      <button class="ghost" id="notif">${perm === 'granted' ? 'Notifications are on ✓' : 'Turn on notifications'}</button></div>
+    <div class="card"><h3>What Kettle can see</h3><p class="tiny muted">Which room has movement, and when the front door opens. No video, no sound, no location is ever stored or shared.</p></div>
+    <div class="card"><h3>Sensors <span class="tag ${st.mode === 'live' ? '' : 'lav'}">${st.mode === 'live' ? 'live' : 'recorded home'}</span></h3>
+      <p class="tiny muted" style="margin-bottom:12px">${esc(st.badge)}${st.sensor && st.sensor.ok === false ? '<br><b style="color:var(--pink)">' + esc(st.sensor.error) + '</b>' : ''}</p>
+      <div class="tabs" style="margin-bottom:10px"><button class="on" disabled>Room</button>
+        <select id="room" style="flex:2;border:0;background:#fff;border-radius:999px;padding:8px;font:inherit;font-weight:800">
+          ${['Kitchen','LivingRoom','Bathroom','Bedroom','DiningRoom'].map(r => `<option value="${r}">${r.replace(/([a-z])([A-Z])/g, '$1 $2')}</option>`).join('')}</select></div>
+      <button class="go" id="cam">Turn a phone or laptop into a sensor <span class="arrow">📷</span></button>
+      <p class="tiny muted" style="margin:8px 4px 12px">The camera is only a motion sensor: frames are compared in memory and thrown away. Nothing is recorded or sent.</p>
+      <button class="ghost" id="gpio">Use Raspberry Pi sensors</button><div style="height:8px"></div>
+      <button class="ghost" id="replay">Try with a real recorded home</button></div>
+    <div class="card"><h3>When to check on Mum</h3>
+      <p class="tiny muted" style="margin-bottom:10px">Kettle learns her normal day. You can also ask it to check sooner after a quiet spell.</p>
+      <div class="tabs">${[[0,'Learned'],[60,'1 h'],[30,'30 min'],[2,'2 min']].map(([v,l]) => `<button data-q="${v}" class="${(st.settings.quiet_limit || 0) == v ? 'on' : ''}">${l}</button>`).join('')}</div>
+      <div style="height:10px"></div>
+      <div class="tabs">${[[false,'Wait 10 min per step'],[true,'Wait 1 min per step']].map(([v,l]) => `<button data-k="${v}" class="${(st.settings.checkin_wait === 1) === v ? 'on' : ''}">${l}</button>`).join('')}</div></div>`;
+}
 
 function render(st) {
+  if (!st) return;
+  if (tab === 'settings' && document.activeElement && document.activeElement.id === 'room') { last = st; return; }
+  last = st;
   const c = st.case;
-  const asked = c && c.asked.includes(me.id);
-  const active = c && c.state !== 'CLOSED';
-  let top = '';
-  if (!active) {
-    const ok = st.kitchen_at;
-    top = `<div class="card status ${ok ? 'ok' : 'wait'}"><div class="ring">${ok ? '☕' : '🌙'}</div><div>
-      <div class="big">${ok ? `Mum's morning is normal` : `Mum's morning hasn't started yet`}</div>
-      <small>${ok ? `Kitchen at ${st.kitchen_at} · usually about ${st.usual_kitchen}` :
-        st.last_seen ? `Last movement: ${esc(st.last_seen.room.toLowerCase())} at ${st.last_seen.at} · usually in the kitchen about ${st.usual_kitchen}` : 'Waiting for the first movement'}</small>
-      </div></div>`;
-    if (c && c.state === 'CLOSED') top += `<div class="card claimed">✓ ${esc(c.outcome)}</div>`;
-  } else {
-    const urgent = c.state === 'EMERGENCY';
-    const action = c.state === 'CLAIMED'
-      ? `<div class="claimed">${c.claimed_by === me.name ? 'You are going. Thank you.' : `${esc(c.claimed_by)} is going to Mum`}</div>
-         ${c.claimed_by === me.name ? `<p></p><button class="btn-go" id="fine">I'm with Mum: she's fine</button><p></p>
-         <button class="btn-ghost" id="help" style="width:100%">I'm with Mum: she needs help</button>` : ''}`
-      : me.has_key
-        ? `<button class="btn-go" id="go">I'm going</button>
-           <p class="tiny muted">${asked ? 'Kettle asked you because you are closest and have a key.' : 'You have a key. You can go even if you were not asked yet.'}</p>`
-        : `<p class="tiny muted">You don't have a key. Kettle is asking ${esc(c.ladder.map(p => p.name).join(', then '))}.</p>`;
-    top = `<div class="card alert ${urgent ? 'urgent' : ''}">
-      <div class="status ${urgent ? 'urgent' : 'warn'}"><div class="ring">${urgent ? '!' : '☕'}</div>
-      <div><div class="big">${urgent ? 'Nobody could go to Mum' : c.state === 'CHECKIN' ? 'Something is unusual at Mum\'s' : c.state === 'CLAIMED' ? 'Someone is on the way' : 'Can someone check on Mum?'}</div>
-      <small>since ${c.opened_at}${c.state === 'CHECKIN' ? ' · asking Mum first' : ''}</small></div></div>
-      <p class="reason">${esc(c.reason)}</p>${urgent ? '<button class="btn-urgent" onclick="location.href=\'tel:999\'">Call emergency services</button><p></p>' : ''}
-      ${action}${msg ? `<p class="tiny"><b>${esc(msg)}</b></p>` : ''}</div>`;
-    if (asked || urgent) notify(c.id + c.state, 'Kettle', c.state === 'EMERGENCY' ? 'Nobody could go to Mum' : 'Can you check on Mum?');
-  }
-  const steps = c ? `<div class="card"><h3>What happened</h3><ul class="steps">${c.steps.map(s => `<li><b>${s.at}</b><span>${esc(s.text)}</span></li>`).join('')}</ul></div>` : '';
-  $('#app').innerHTML = `
-    <div class="hello"><div><small>${esc(st.day || '')}</small><h2>Hi ${esc(me.name)}</h2></div><div class="avatar">${esc(me.name[0])}</div></div>
-    ${top}${steps}
-    <div class="card"><h3>Today at Mum's</h3><ul class="feed">${st.feed.slice().reverse().map(f => `<li class="${f.tone}"><b>${f.at}</b> ${esc(f.text)}</li>`).join('') || '<li>Quiet so far.</li>'}</ul></div>
-    <div>${badge(st)}<p class="tiny muted">${esc(me.role)} · virtual time ${st.now || ''}</p></div>`;
+  const head = `<div class="top"><div><div class="date">${esc(st.day || '')}${st.now ? ' · ' + st.now : ''}</div><div class="hi">Hi, ${esc(me.name)} 👋</div></div>
+    <div style="display:flex;gap:10px"><div class="round">${ICON.bell}${c && c.state !== 'CLOSED' ? '<span class="pip"></span>' : ''}</div>${av(me)}</div></div>`;
+  $('#app').innerHTML = (tab === 'today' ? head + today(st) : tab === 'timeline' ? timeline(st) : tab === 'circle' ? circle(st) : settings(st));
+  document.querySelector('.nav [data-tab="timeline"]').innerHTML = ICON.clock + (c && c.state !== 'CLOSED' ? '<span class="dot"></span>' : '');
+  if (c && c.state !== 'CLOSED' && (c.asked.includes(me.id) || c.state === 'EMERGENCY' || c.state === 'CLAIMED'))
+    notify(c.id + c.state, c.state === 'CLAIMED' ? `${c.claimed_by} is going to Mum` : 'Can you check on Mum?', c.reason.slice(0, 90) + '…');
   const go = $('#go'); if (go) go.onclick = async () => { go.disabled = true; const r = await post('/api/claim', { who: me.id }); msg = r.ok ? '' : (r.msg || ''); };
   const fine = $('#fine'); if (fine) fine.onclick = () => post('/api/resolve', { who: me.id, outcome: 'she is fine' });
   const help = $('#help'); if (help) help.onclick = () => post('/api/resolve', { who: me.id, outcome: 'she needed help' });
+  const rs = $('#room'); if (rs) { rs.value = selRoom; rs.onchange = () => (selRoom = rs.value); }
+  const cam = $('#cam'); if (cam) cam.onclick = () => window.open('/sensor?room=' + selRoom, '_blank');
+  const gp = $('#gpio'); if (gp) gp.onclick = async () => { const r = await post('/api/live', { kind: 'gpio' }); if (!r.ok) alert(r.msg); };
+  const rp = $('#replay'); if (rp) rp.onclick = () => post('/api/start', { scenario: 'ordinary', speed: 4 });
+  document.querySelectorAll('[data-q]').forEach(b => b.onclick = () => post('/api/settings', { quiet_limit: +b.dataset.q || null }));
+  document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => post('/api/settings', { quick: b.dataset.k === 'true' }));
+  const nb = $('#notif'); if (nb) nb.onclick = async () => { if (window.Notification) await Notification.requestPermission(); render(last); };
 }
 live(render);
 </script></body></html>

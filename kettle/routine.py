@@ -102,9 +102,11 @@ class Verdict:
 class Watcher:
     """Evaluate one day minute by minute as events arrive (works the same live, replayed or simulated)."""
 
-    def __init__(self, routine: Routine, day: date):
+    def __init__(self, routine: Routine, day: date, started: datetime | None = None, quiet_limit: int | None = None):
         self.r = routine
         self.day = day
+        self.started = started          # live: Kettle only judges a morning it was running for
+        self.quiet_limit = quiet_limit  # family setting: alert sooner than the learned limit
         self.evs: list[Event] = []
         self.kitchen_seen: datetime | None = None
         self.awake_seen: datetime | None = None
@@ -137,14 +139,15 @@ class Watcher:
             return None
         mnow = minutes(now)
         dl = self.r.morning_deadline(self.day)
-        if dl and "morning" not in self.fired and not self.kitchen_seen and mnow >= dl and mnow < 14 * 60:
+        watched_morning = self.started is None or minutes(self.started) <= (dl or 0)
+        if dl and watched_morning and "morning" not in self.fired and not self.kitchen_seen and dl <= mnow < 14 * 60:
             m = self.r.morning.get(wclass(self.day)) or self.r.morning["all"]
             last = self.last_motion
             self.fired.add("morning")
             return Verdict("morning", now,
                            f"No kitchen activity yet. On {m['n']} of the last {m['n']} {wclass(self.day)}s she was in the "
                            f"kitchen by {hhmm(m['latest'])} (usually around {hhmm(m['p50'])}). "
-                           f"Last movement: {last.room.lower()} at {last.at:%H:%M}." if last else
+                           f"Last movement: {room(last.room)} at {last.at:%H:%M}." if last else
                            f"No kitchen activity and no movement at all today.",
                            {"deadline": hhmm(dl), "usual": hhmm(m["p50"]), "latest": hhmm(m["latest"]), "n": m["n"],
                             "last_room": last.room if last else None, "last_at": last.at.isoformat() if last else None})
@@ -153,15 +156,28 @@ class Watcher:
             s = self.r.stillness.get(lm.room)
             if s:
                 quiet = int((now - lm.at).total_seconds() // 60)
-                if quiet >= s["threshold"]:
+                limit = min(s["threshold"], self.quiet_limit) if self.quiet_limit else s["threshold"]
+                if quiet >= limit:
+                    if self.quiet_limit and limit < s["threshold"]:
+                        self.fired.add("stillness")
+                        return Verdict("stillness", now,
+                                       f"No movement for {quiet} minutes since the {room(lm.room)} at {lm.at:%H:%M}. "
+                                       f"Your family asked Kettle to check after {self.quiet_limit} quiet minutes "
+                                       f"(her own longest quiet spell there: {int(s['max'])} min).",
+                                       {"room": lm.room, "quiet_min": quiet, "limit": limit, "max": int(s["max"])})
                     self.fired.add("stillness")
                     return Verdict("stillness", now,
-                                   f"No movement for {quiet} minutes since the {lm.room.lower()} at {lm.at:%H:%M}. "
+                                   f"No movement for {quiet} minutes since the {room(lm.room)} at {lm.at:%H:%M}. "
                                    f"In the last {s['n']} days, the longest she ever stayed still after the "
-                                   f"{lm.room.lower()} was {int(s['max'])} min (a typical day: {int(s['p50'])} min).",
+                                   f"{room(lm.room)} was {int(s['max'])} min (a typical day: {int(s['p50'])} min).",
                                    {"room": lm.room, "quiet_min": quiet, "p50": int(s["p50"]), "max": int(s["max"]),
                                     "threshold": s["threshold"], "n": s["n"], "since": lm.at.isoformat()})
         return None
+
+
+def room(name: str) -> str:
+    import re
+    return re.sub(r'([a-z])([A-Z])', r'\1 \2', name).lower()
 
 
 def hhmm(m: float) -> str:

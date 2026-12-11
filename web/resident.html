@@ -1,31 +1,39 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fdf8e8"><link rel="manifest" href="/static/manifest.json">
 <title>Kettle</title><link rel="stylesheet" href="/static/style.css"></head>
-<body><div class="toast"></div><main class="screen" id="app">Loading…</main>
+<body><div class="toast"></div><div class="app mum" id="app" style="padding-bottom:30px"></div>
 <script type="module">
-import { live, post, $, esc, notify } from '/static/common.js';
+import { live, post, $, esc, ICON, notify, source } from '/static/common.js';
 function render(st) {
   const c = st.case;
-  const asking = c && c.state !== 'CLOSED' && c.state !== 'CLAIMED';
+  const asking = c && (c.state === 'CHECKIN' || c.state === 'NOTIFYING' || c.state === 'EMERGENCY');
   let body;
   if (asking) {
     notify(c.id, 'Good morning', 'Are you all right?');
-    body = `<div class="card alert"><div class="big" style="font-size:26px">Good morning. Are you all right?</div>
-      <p class="reason">Kettle hasn't noticed your usual morning yet. If you're fine, just tap below and nobody will be bothered.</p>
-      <button class="btn-go res-big" id="ok">I'm fine</button></div>`;
+    body = `<div class="hero warn"><div class="deco"></div><div class="deco2"></div><div class="mug">☕</div>
+        <span class="kicker">${ICON.bell} Good morning</span><h1>Are you<br>all right?</h1>
+        <p>Your morning looks different today. Tap below and nobody will be bothered.</p></div>
+      <div style="padding:0 16px;margin-top:-20px;position:relative;z-index:2"><button class="big-ok" id="ok">I'm fine<small>Tell my family</small></button></div>`;
   } else if (c && c.state === 'CLAIMED') {
-    body = `<div class="card claimed" style="font-size:20px">${esc(c.claimed_by)} is coming to see you.</div>
-      <button class="btn-go res-big" id="ok">I'm fine, no need</button>`;
+    body = `<div class="hero going"><div class="deco"></div><div class="deco2"></div><div class="mug">🚶</div>
+        <span class="kicker">${ICON.people} Someone is coming</span><h1>${esc(c.claimed_by)} is<br>on the way</h1>
+        <p>Just to make sure you're all right.</p></div>
+      <div style="padding:0 16px;margin-top:-20px;position:relative;z-index:2"><button class="big-ok" id="ok">I'm fine<small>No need to come</small></button></div>`;
   } else {
-    body = `<div class="card status ok"><div class="ring">☕</div><div><div class="big">All is well</div>
-      <small>Kettle is quietly keeping you company.</small></div></div>`;
+    body = `<div class="hero ${st.paused ? 'wait' : 'ok'}"><div class="deco"></div><div class="deco2"></div><div class="mug">${st.paused ? '🧳' : '🌿'}</div>
+        <span class="kicker">${ICON.shield} ${st.paused ? 'Paused' : 'All is well'}</span>
+        <h1>${st.paused ? 'Have a lovely<br>trip' : 'Good day,<br>Mum'}</h1>
+        <p>${st.paused ? 'Nobody will be alerted while you are away.' : 'Kettle is quietly keeping you company. You don\'t need to do anything.'}</p></div>`;
   }
-  $('#app').innerHTML = `<div class="hello"><div><small>${esc(st.day || '')}</small><h2>Hello, Mum</h2></div><div class="avatar">M</div></div>
+  $('#app').innerHTML = `<div class="top"><div><div class="date">${esc(st.day || '')}${st.now ? ' · ' + st.now : ''}</div><div class="hi">Hello, Mum</div></div>
+      <div class="av" style="background:var(--amber)">M</div></div>
     ${body}
-    <div class="card"><h3>${st.paused ? 'Kettle is paused' : 'Going away?'}</h3>
-      <p class="tiny muted">${st.paused ? 'Nobody will be alerted until you turn it back on.' : 'Pause Kettle while you are away so nobody worries.'}</p>
-      <button class="btn-soft" id="pause" style="width:100%">${st.paused ? 'I\'m back: turn Kettle on' : 'I\'m away: pause Kettle'}</button></div>
-    <div class="card"><h3>What Kettle shares</h3><p class="tiny muted">Only when rooms see movement and when the front door opens. No cameras, no microphones, no location. Your family sees an alert only when your day is very different from your usual.</p></div>`;
+    <div class="card"><h3>${st.paused ? 'Back home?' : 'Going away?'}</h3>
+      <p class="tiny muted" style="margin-bottom:12px">${st.paused ? 'Turn Kettle back on when you\'re home.' : 'Pause Kettle while you\'re away so nobody worries.'}</p>
+      <button class="ghost" id="pause">${st.paused ? 'I\'m home' : 'I\'m going away'}</button></div>
+    <div class="card"><h3>What Kettle notices</h3><p class="tiny muted">Only which room has movement and when the front door opens. Never video, sound or where you go.</p></div>
+    ${source(st)}`;
   const ok = $('#ok'); if (ok) ok.onclick = () => post('/api/resident/ok');
   $('#pause').onclick = () => post('/api/resident/pause', { on: !st.paused });
 }

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kettle · everyone at once</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <a class="brand" href="/" style="text-decoration:none;color:inherit"><div class="logo">☕</div><div><h1>Kettle</h1>
+      <div class="muted">Mum, her son, the neighbour and her daughter: four phones, one home.</div></div></a>
+  </div>
+  <div class="bar-ctl">
+    <select id="scenario"></select>
+    <span class="pill" id="play">▶ Play</span>
+    <label class="pill">speed <input id="speed" type="range" min="0.5" max="20" step="0.5" value="4" style="width:110px"></label>
+    <span class="pill dark" id="race" title="Rahim and Nadia press I'm going at the same moment">Both press "I'm going"</span>
+    <span class="pill soft" id="clock">–</span>
+  </div>
+  <div class="note" id="badge"></div>
+  <div class="board">
+    <div class="phone"><iframe src="/phone/mum"></iframe><div class="cap">Mum · lives alone</div></div>
+    <div class="phone"><iframe src="/phone/rahim"></iframe><div class="cap">Rahim · son · 1.5 km · key</div></div>
+    <div class="phone"><iframe src="/phone/nadia"></iframe><div class="cap">Nadia · neighbour · key</div></div>
+    <div class="phone"><iframe src="/phone/sara"></iframe><div class="cap">Sara · daughter · far away</div></div>
+  </div>
+</div>
+<script type="module">
+import { live, post, $, esc } from '/static/common.js';
+const sc = await (await fetch('/api/scenarios')).json();
+$('#scenario').innerHTML = sc.map(s => `<option value="${s.id}">${esc(s.title)}</option>`).join('');
+$('#play').onclick = () => post('/api/start', { scenario: $('#scenario').value, speed: $('#speed').value });
+$('#speed').oninput = () => post('/api/speed', { speed: $('#speed').value });
+$('#race').onclick = async () => {
+  const [a, b] = await Promise.all([post('/api/claim', { who: 'rahim' }), post('/api/claim', { who: 'nadia' })]);
+  $('#badge').innerHTML = `<b>Race:</b> Rahim: ${a.ok ? 'won the claim' : esc(a.msg)} · Nadia: ${b.ok ? 'won the claim' : esc(b.msg)}`;
+};
+live(st => {
+  $('#clock').textContent = st.now ? `⏱ ${st.now} · ${st.day}` : '–';
+  if (!/Race/.test($('#badge').innerHTML)) $('#badge').innerHTML = esc(st.badge) + (st.scenario_note ? ' · ' + esc(st.scenario_note) : '');
+  if (st.scenario && document.activeElement !== $('#scenario')) $('#scenario').value = st.scenario;
+});
+</script></body></html>
