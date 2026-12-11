@@ -4,7 +4,10 @@
                  and thrown away; no image is ever stored or sent.
   GpioSensor     Raspberry Pi: PIR motion sensors and magnetic door (reed) switches on GPIO pins.
 
-Auto-detect (kettle.sensors.detect): a Raspberry Pi with a sensors.json -> GPIO; otherwise nothing live.
+Auto-detect (kettle.sensors.detect), on any computer:
+  sensors.json present -> every camera and GPIO sensor listed in it, together
+  a Raspberry Pi with a camera at /dev/video0 and no sensors.json -> that camera as the Kitchen sensor
+  otherwise -> nothing live (Kettle opens with the recorded CASAS home)
 """
 from __future__ import annotations
 
@@ -44,7 +47,14 @@ class WebcamSensor(Sensor):
 
     def _open(self):
         import cv2
-        for backend in (getattr(cv2, "CAP_MSMF", 0), getattr(cv2, "CAP_DSHOW", 0), 0):
+        import sys
+        if sys.platform.startswith("linux"):
+            backends = (cv2.CAP_V4L2, 0)                 # Raspberry Pi / Linux USB webcams
+        elif sys.platform == "win32":
+            backends = (cv2.CAP_MSMF, cv2.CAP_DSHOW, 0)
+        else:
+            backends = (0,)
+        for backend in backends:
             cap = cv2.VideoCapture(self.camera, backend) if backend else cv2.VideoCapture(self.camera)
             if cap.isOpened() and cap.read()[0]:
                 return cap
@@ -141,6 +151,41 @@ class BrowserSensor(Sensor):
         self.push = None
 
 
+class MultiSensor(Sensor):
+    """Several sensors in one home (e.g. a USB webcam in the kitchen + a PIR in the bathroom + the door)."""
+
+    def __init__(self, sensors: list[Sensor]):
+        self.sensors = sensors
+        self.name = " + ".join(s.name for s in sensors)
+        self.ok: bool | None = None
+        self.error = ""
+
+    def start(self, push: Push):
+        for s in self.sensors:
+            s.start(push)
+        bad = [s for s in self.sensors if getattr(s, "ok", None) is False]
+        self.ok = len(bad) < len(self.sensors)
+        self.error = "; ".join(getattr(s, "error", "") for s in bad)
+
+    def stop(self):
+        for s in self.sensors:
+            s.stop()
+
+
+def from_config(cfg: dict) -> Sensor | None:
+    """{"camera": [{"index": 0, "room": "Kitchen"}], "gpio": [{"pin": 17, "kind": "motion", "room": "Bathroom"},
+                                                          {"pin": 27, "kind": "door"}]}"""
+    found: list[Sensor] = []
+    for c in cfg.get("camera", []):
+        found.append(WebcamSensor(room=c.get("room", "Kitchen"), camera=int(c.get("index", 0)),
+                                  sensitivity=float(c.get("sensitivity", 0.012))))
+    if cfg.get("gpio"):
+        found.append(GpioSensor(cfg["gpio"]))
+    if not found:
+        return None
+    return found[0] if len(found) == 1 else MultiSensor(found)
+
+
 def on_raspberry_pi() -> bool:
     try:
         return "raspberry pi" in Path("/proc/device-tree/model").read_text(errors="ignore").lower()
@@ -149,9 +194,9 @@ def on_raspberry_pi() -> bool:
 
 
 def detect() -> Sensor | None:
-    """GPIO sensors when running on a Raspberry Pi that has a sensors.json; otherwise None."""
-    if on_raspberry_pi() and CONFIG.exists():
-        cfg = json.loads(CONFIG.read_text())
-        if cfg.get("gpio"):
-            return GpioSensor(cfg["gpio"])
+    """Live sensors for this computer, or None (then Kettle opens with the recorded CASAS home)."""
+    if CONFIG.exists():
+        return from_config(json.loads(CONFIG.read_text()))
+    if on_raspberry_pi() and Path("/dev/video0").exists():
+        return WebcamSensor(room="Kitchen", camera=0)
     return None

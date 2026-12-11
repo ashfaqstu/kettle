@@ -112,6 +112,18 @@ def test_family_quiet_limit_alerts_sooner_and_says_why(home):
     assert v and v.kind == "stillness" and "asked Kettle to check after 2" in v.reason
 
 
+def test_sensors_json_builds_camera_and_gpio_together():
+    from kettle.sensors import GpioSensor, MultiSensor, WebcamSensor, from_config
+    s = from_config({"camera": [{"index": 0, "room": "Kitchen"}],
+                     "gpio": [{"pin": 17, "kind": "motion", "room": "Bathroom"}, {"pin": 27, "kind": "door"}]})
+    assert isinstance(s, MultiSensor)
+    assert [type(x) for x in s.sensors] == [WebcamSensor, GpioSensor]
+    assert "Kitchen" in s.name and "GPIO17" in s.name
+    one = from_config({"camera": [{"index": 0, "room": "LivingRoom"}]})
+    assert isinstance(one, WebcamSensor) and one.room == "LivingRoom"
+    assert from_config({}) is None
+
+
 def test_live_start_after_deadline_does_not_alarm_the_morning(home):
     days, rooms, cd = home
     i = pick(home, 120)
