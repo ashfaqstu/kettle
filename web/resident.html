@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kettle</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="toast"></div><main class="screen" id="app">Loading…</main>
+<script type="module">
+import { live, post, $, esc, notify } from '/static/common.js';
+function render(st) {
+  const c = st.case;
+  const asking = c && c.state !== 'CLOSED' && c.state !== 'CLAIMED';
+  let body;
+  if (asking) {
+    notify(c.id, 'Good morning', 'Are you all right?');
+    body = `<div class="card alert"><div class="big" style="font-size:26px">Good morning. Are you all right?</div>
+      <p class="reason">Kettle hasn't noticed your usual morning yet. If you're fine, just tap below and nobody will be bothered.</p>
+      <button class="btn-go res-big" id="ok">I'm fine</button></div>`;
+  } else if (c && c.state === 'CLAIMED') {
+    body = `<div class="card claimed" style="font-size:20px">${esc(c.claimed_by)} is coming to see you.</div>
+      <button class="btn-go res-big" id="ok">I'm fine, no need</button>`;
+  } else {
+    body = `<div class="card status ok"><div class="ring">☕</div><div><div class="big">All is well</div>
+      <small>Kettle is quietly keeping you company.</small></div></div>`;
+  }
+  $('#app').innerHTML = `<div class="hello"><div><small>${esc(st.day || '')}</small><h2>Hello, Mum</h2></div><div class="avatar">M</div></div>
+    ${body}
+    <div class="card"><h3>${st.paused ? 'Kettle is paused' : 'Going away?'}</h3>
+      <p class="tiny muted">${st.paused ? 'Nobody will be alerted until you turn it back on.' : 'Pause Kettle while you are away so nobody worries.'}</p>
+      <button class="btn-soft" id="pause" style="width:100%">${st.paused ? 'I\'m back: turn Kettle on' : 'I\'m away: pause Kettle'}</button></div>
+    <div class="card"><h3>What Kettle shares</h3><p class="tiny muted">Only when rooms see movement and when the front door opens. No cameras, no microphones, no location. Your family sees an alert only when your day is very different from your usual.</p></div>`;
+  const ok = $('#ok'); if (ok) ok.onclick = () => post('/api/resident/ok');
+  $('#pause').onclick = () => post('/api/resident/pause', { on: !st.paused });
+}
+live(render);
+</script></body></html>

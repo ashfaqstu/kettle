@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kettle</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="toast"></div><main class="screen" id="app">Loading…</main>
+<script type="module">
+import { live, post, $, esc, badge, notify } from '/static/common.js';
+const who = location.pathname.split('/').pop();
+let me = null, msg = '';
+const people = await (await fetch('/api/people')).json();
+me = people.find(p => p.id === who) || people[1];
+
+function render(st) {
+  const c = st.case;
+  const asked = c && c.asked.includes(me.id);
+  const active = c && c.state !== 'CLOSED';
+  let top = '';
+  if (!active) {
+    const ok = st.kitchen_at;
+    top = `<div class="card status ${ok ? 'ok' : 'wait'}"><div class="ring">${ok ? '☕' : '🌙'}</div><div>
+      <div class="big">${ok ? `Mum's morning is normal` : `Mum's morning hasn't started yet`}</div>
+      <small>${ok ? `Kitchen at ${st.kitchen_at} · usually about ${st.usual_kitchen}` :
+        st.last_seen ? `Last movement: ${esc(st.last_seen.room.toLowerCase())} at ${st.last_seen.at} · usually in the kitchen about ${st.usual_kitchen}` : 'Waiting for the first movement'}</small>
+      </div></div>`;
+    if (c && c.state === 'CLOSED') top += `<div class="card claimed">✓ ${esc(c.outcome)}</div>`;
+  } else {
+    const urgent = c.state === 'EMERGENCY';
+    const action = c.state === 'CLAIMED'
+      ? `<div class="claimed">${c.claimed_by === me.name ? 'You are going. Thank you.' : `${esc(c.claimed_by)} is going to Mum`}</div>
+         ${c.claimed_by === me.name ? `<p></p><button class="btn-go" id="fine">I'm with Mum: she's fine</button><p></p>
+         <button class="btn-ghost" id="help" style="width:100%">I'm with Mum: she needs help</button>` : ''}`
+      : me.has_key
+        ? `<button class="btn-go" id="go">I'm going</button>
+           <p class="tiny muted">${asked ? 'Kettle asked you because you are closest and have a key.' : 'You have a key. You can go even if you were not asked yet.'}</p>`
+        : `<p class="tiny muted">You don't have a key. Kettle is asking ${esc(c.ladder.map(p => p.name).join(', then '))}.</p>`;
+    top = `<div class="card alert ${urgent ? 'urgent' : ''}">
+      <div class="status ${urgent ? 'urgent' : 'warn'}"><div class="ring">${urgent ? '!' : '☕'}</div>
+      <div><div class="big">${urgent ? 'Nobody could go to Mum' : c.state === 'CHECKIN' ? 'Something is unusual at Mum\'s' : c.state === 'CLAIMED' ? 'Someone is on the way' : 'Can someone check on Mum?'}</div>
+      <small>since ${c.opened_at}${c.state === 'CHECKIN' ? ' · asking Mum first' : ''}</small></div></div>
+      <p class="reason">${esc(c.reason)}</p>${urgent ? '<button class="btn-urgent" onclick="location.href=\'tel:999\'">Call emergency services</button><p></p>' : ''}
+      ${action}${msg ? `<p class="tiny"><b>${esc(msg)}</b></p>` : ''}</div>`;
+    if (asked || urgent) notify(c.id + c.state, 'Kettle', c.state === 'EMERGENCY' ? 'Nobody could go to Mum' : 'Can you check on Mum?');
+  }
+  const steps = c ? `<div class="card"><h3>What happened</h3><ul class="steps">${c.steps.map(s => `<li><b>${s.at}</b><span>${esc(s.text)}</span></li>`).join('')}</ul></div>` : '';
+  $('#app').innerHTML = `
+    <div class="hello"><div><small>${esc(st.day || '')}</small><h2>Hi ${esc(me.name)}</h2></div><div class="avatar">${esc(me.name[0])}</div></div>
+    ${top}${steps}
+    <div class="card"><h3>Today at Mum's</h3><ul class="feed">${st.feed.slice().reverse().map(f => `<li class="${f.tone}"><b>${f.at}</b> ${esc(f.text)}</li>`).join('') || '<li>Quiet so far.</li>'}</ul></div>
+    <div>${badge(st)}<p class="tiny muted">${esc(me.role)} · virtual time ${st.now || ''}</p></div>`;
+  const go = $('#go'); if (go) go.onclick = async () => { go.disabled = true; const r = await post('/api/claim', { who: me.id }); msg = r.ok ? '' : (r.msg || ''); };
+  const fine = $('#fine'); if (fine) fine.onclick = () => post('/api/resolve', { who: me.id, outcome: 'she is fine' });
+  const help = $('#help'); if (help) help.onclick = () => post('/api/resolve', { who: me.id, outcome: 'she needed help' });
+}
+live(render);
+</script></body></html>

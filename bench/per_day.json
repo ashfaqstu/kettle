@@ -1,0 +1,8948 @@
+{
+ "per_day": [
+  {
+   "day": "2011-07-13",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-15",
+   "kettle": [
+    [
+     "stillness",
+     "19:44",
+     "No movement for 78 minutes since the workarea at 18:25. In the last 28 days, the longest she ever stayed still after the workarea was 62 min (a typical day: 17 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-18",
+   "kettle": [
+    [
+     "stillness",
+     "19:09",
+     "No movement for 45 minutes since the bathroom at 18:23. In the last 28 days, the longest she ever stayed still after the bathroom was 21 min (a typical day: 11 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-19",
+   "kettle": [
+    [
+     "stillness",
+     "15:43",
+     "No movement for 100 minutes since the bedroom at 14:02. In the last 28 days, the longest she ever stayed still after the bedroom was 82 min (a typical day: 35 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-23",
+   "kettle": [
+    [
+     "stillness",
+     "20:58",
+     "No movement for 201 minutes since the kitchen at 17:36. In the last 28 days, the longest she ever stayed still after the kitchen was 174 min (a typical day: 12 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:37"
+    ]
+   ]
+  },
+  {
+   "day": "2011-07-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:04"
+    ],
+    [
+     "still",
+     "20:18"
+    ]
+   ]
+  },
+  {
+   "day": "2011-07-25",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-26",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-27",
+   "kettle": [
+    [
+     "stillness",
+     "18:48",
+     "No movement for 98 minutes since the livingroom at 17:09. In the last 28 days, the longest she ever stayed still after the livingroom was 80 min (a typical day: 8 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-07-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-07-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:24"
+    ]
+   ]
+  },
+  {
+   "day": "2011-07-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:17"
+    ]
+   ]
+  },
+  {
+   "day": "2011-07-31",
+   "kettle": [
+    [
+     "stillness",
+     "20:05",
+     "No movement for 71 minutes since the bathroom at 18:53. In the last 28 days, the longest she ever stayed still after the bathroom was 56 min (a typical day: 10 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "13:49"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:04"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-05",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:04"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-07",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:34"
+    ],
+    [
+     "still",
+     "20:18"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:23"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:17"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:16"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-13",
+   "kettle": [
+    [
+     "morning",
+     "08:22",
+     "No kitchen activity yet. On 8 of the last 8 weekends she was in the kitchen by 07:59 (usually around 07:38). Last movement: bedroom at 07:56."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-14",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:35"
+    ],
+    [
+     "still",
+     "16:30"
+    ],
+    [
+     "still",
+     "20:16"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-15",
+   "kettle": [
+    [
+     "morning",
+     "08:27",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 08:18 (usually around 07:48). Last movement: bathroom at 08:26."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:04"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-18",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:33"
+    ],
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:13"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:12"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-26",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-27",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-28",
+   "kettle": [
+    [
+     "stillness",
+     "16:21",
+     "No movement for 140 minutes since the livingroom at 14:00. In the last 20 days, the longest she ever stayed still after the livingroom was 119 min (a typical day: 5 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-08-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:16"
+    ]
+   ]
+  },
+  {
+   "day": "2011-08-31",
+   "kettle": [
+    [
+     "stillness",
+     "10:10",
+     "No movement for 191 minutes since the livingroom at 06:58. In the last 20 days, the longest she ever stayed still after the livingroom was 165 min (a typical day: 5 min)."
+    ],
+    [
+     "stillness",
+     "14:49",
+     "No movement for 244 minutes since the kitchen at 10:44. In the last 28 days, the longest she ever stayed still after the kitchen was 213 min (a typical day: 21 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "09:59"
+    ],
+    [
+     "still",
+     "13:45"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-01",
+   "kettle": [
+    [
+     "morning",
+     "08:43",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-03",
+   "kettle": [
+    [
+     "stillness",
+     "21:17",
+     "No movement for 126 minutes since the bathroom at 19:10. In the last 28 days, the longest she ever stayed still after the bathroom was 106 min (a typical day: 12 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-04",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:32"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-05",
+   "kettle": [
+    [
+     "morning",
+     "08:42",
+     "No kitchen activity yet. On 19 of the last 19 weekdays she was in the kitchen by 08:35 (usually around 07:52). Last movement: bedroom at 08:40."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-07",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:07"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-11",
+   "kettle": [
+    [
+     "stillness",
+     "18:40",
+     "No movement for 46 minutes since the workarea at 17:53. In the last 28 days, the longest she ever stayed still after the workarea was 33 min (a typical day: 14 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:03"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:06"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-14",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:16"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:07"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-18",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:41"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-19",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:02"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:06"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:22"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:47"
+    ],
+    [
+     "still",
+     "20:12"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:17"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:58"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-09-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-09-30",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-02",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:06"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:14"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-04",
+   "kettle": [
+    [
+     "stillness",
+     "15:31",
+     "No movement for 54 minutes since the diningroom at 14:36. In the last 28 days, the longest she ever stayed still after the diningroom was 40 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:21"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-05",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:11"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:15"
+    ],
+    [
+     "still",
+     "20:01"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-10",
+   "kettle": [
+    [
+     "stillness",
+     "18:58",
+     "No movement for 56 minutes since the kitchen at 18:01. In the last 28 days, the longest she ever stayed still after the kitchen was 42 min (a typical day: 12 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:19"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-15",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-16",
+   "kettle": [
+    [
+     "stillness",
+     "19:29",
+     "No movement for 143 minutes since the bedroom at 17:05. In the last 28 days, the longest she ever stayed still after the bedroom was 121 min (a typical day: 56 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "16:26"
+    ],
+    [
+     "still",
+     "20:06"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:17"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-18",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:14"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-23",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:33"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:16"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:13"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-27",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-10-30",
+   "kettle": [
+    [
+     "stillness",
+     "19:49",
+     "No movement for 45 minutes since the bathroom at 19:03. In the last 28 days, the longest she ever stayed still after the bathroom was 14 min (a typical day: 11 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "12:29"
+    ]
+   ]
+  },
+  {
+   "day": "2011-10-31",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:48"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-02",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:08"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-03",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-05",
+   "kettle": [
+    [
+     "stillness",
+     "13:09",
+     "No movement for 246 minutes since the bedroom at 09:02. In the last 28 days, the longest she ever stayed still after the bedroom was 215 min (a typical day: 55 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "12:03"
+    ],
+    [
+     "still",
+     "20:13"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:25"
+    ],
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:00"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-10",
+   "kettle": [
+    [
+     "morning",
+     "08:27",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 08:03 (usually around 07:46). Last movement: bathroom at 08:26."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-11",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:21"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:11"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-16",
+   "kettle": [
+    [
+     "stillness",
+     "18:57",
+     "No movement for 164 minutes since the livingroom at 16:12. In the last 24 days, the longest she ever stayed still after the livingroom was 140 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:13"
+    ]
+   ]
+  },
+  {
+   "day": "2011-11-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-11-18",
+   "kettle": [
+    [
+     "stillness",
+     "22:00",
+     "No movement for 355 minutes since the livingroom at 16:04. In the last 23 days, the longest she ever stayed still after the livingroom was 314 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:05"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-03",
+   "kettle": [
+    [
+     "morning",
+     "08:14",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ],
+    [
+     "still",
+     "20:23"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-04",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:34"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:53"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:03"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-07",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:34"
+    ],
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:03"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-13",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:29"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-18",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:16"
+    ],
+    [
+     "still",
+     "20:12"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-19",
+   "kettle": [
+    [
+     "stillness",
+     "09:50",
+     "No movement for 45 minutes since the diningroom at 09:04. In the last 28 days, the longest she ever stayed still after the diningroom was 10 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:11"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-24",
+   "kettle": [
+    [
+     "stillness",
+     "20:21",
+     "No movement for 355 minutes since the livingroom at 14:25. In the last 23 days, the longest she ever stayed still after the livingroom was 314 min (a typical day: 7 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "17:26"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-26",
+   "kettle": [
+    [
+     "morning",
+     "08:43",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ],
+    [
+     "still",
+     "20:01"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-27",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:13"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:18"
+    ]
+   ]
+  },
+  {
+   "day": "2011-12-30",
+   "kettle": [
+    [
+     "stillness",
+     "20:55",
+     "No movement for 165 minutes since the kitchen at 18:09. In the last 28 days, the longest she ever stayed still after the kitchen was 141 min (a typical day: 13 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2011-12-31",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-01",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:03"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-04",
+   "kettle": [
+    [
+     "stillness",
+     "21:35",
+     "No movement for 234 minutes since the kitchen at 17:40. In the last 28 days, the longest she ever stayed still after the kitchen was 204 min (a typical day: 14 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:47"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:11"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-10",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:17"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-11",
+   "kettle": [
+    [
+     "stillness",
+     "20:54",
+     "No movement for 45 minutes since the bathroom at 20:08. In the last 28 days, the longest she ever stayed still after the bathroom was 32 min (a typical day: 10 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-13",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-15",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:10"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-18",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:14"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:06"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-21",
+   "kettle": [
+    [
+     "stillness",
+     "10:01",
+     "No movement for 45 minutes since the diningroom at 09:15. In the last 28 days, the longest she ever stayed still after the diningroom was 11 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:57"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-01-24",
+   "kettle": [
+    [
+     "stillness",
+     "16:22",
+     "No movement for 79 minutes since the bathroom at 15:02. In the last 28 days, the longest she ever stayed still after the bathroom was 63 min (a typical day: 10 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:15"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:04"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-26",
+   "kettle": [
+    [
+     "stillness",
+     "18:18",
+     "No movement for 271 minutes since the kitchen at 13:46. In the last 28 days, the longest she ever stayed still after the kitchen was 238 min (a typical day: 38 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "16:47"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-27",
+   "kettle": [
+    [
+     "morning",
+     "08:14",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-01-31",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-03",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:52"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-06",
+   "kettle": [
+    [
+     "stillness",
+     "17:30",
+     "No movement for 51 minutes since the workarea at 16:38. In the last 27 days, the longest she ever stayed still after the workarea was 38 min (a typical day: 5 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-07",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:55"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-12",
+   "kettle": [
+    [
+     "stillness",
+     "19:56",
+     "No movement for 147 minutes since the livingroom at 17:28. In the last 25 days, the longest she ever stayed still after the livingroom was 125 min (a typical day: 10 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "11:42"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "18:49"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-18",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:51"
+    ],
+    [
+     "still",
+     "20:07"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:07"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-24",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-25",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-02-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:27"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:29"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:29"
+    ]
+   ]
+  },
+  {
+   "day": "2012-02-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-01",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:22"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-03",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-04",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-05",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:38"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:07"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-10",
+   "kettle": [
+    [
+     "morning",
+     "07:36",
+     "No kitchen activity yet. On 8 of the last 8 weekends she was in the kitchen by 07:11 (usually around 07:04). Last movement: bathroom at 07:23."
+    ],
+    [
+     "stillness",
+     "21:01",
+     "No movement for 125 minutes since the workarea at 18:55. In the last 27 days, the longest she ever stayed still after the workarea was 105 min (a typical day: 7 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-11",
+   "kettle": [
+    [
+     "stillness",
+     "18:16",
+     "No movement for 45 minutes since the diningroom at 17:30. In the last 28 days, the longest she ever stayed still after the diningroom was 16 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:36"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-18",
+   "kettle": [
+    [
+     "stillness",
+     "18:51",
+     "No movement for 113 minutes since the livingroom at 16:57. In the last 25 days, the longest she ever stayed still after the livingroom was 94 min (a typical day: 13 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "14:52"
+    ],
+    [
+     "still",
+     "19:58"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:44"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "18:53"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:09"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-24",
+   "kettle": [
+    [
+     "stillness",
+     "08:23",
+     "No movement for 90 minutes since the bedroom at 06:52. In the last 28 days, the longest she ever stayed still after the bedroom was 73 min (a typical day: 28 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:49"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-26",
+   "kettle": [
+    [
+     "morning",
+     "07:43",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 07:18 (usually around 07:06). Last movement: bedroom at 07:17."
+    ],
+    [
+     "stillness",
+     "12:40",
+     "No movement for 112 minutes since the bedroom at 10:47. In the last 28 days, the longest she ever stayed still after the bedroom was 93 min (a typical day: 27 min)."
+    ],
+    [
+     "stillness",
+     "20:13",
+     "No movement for 112 minutes since the bedroom at 18:20. In the last 28 days, the longest she ever stayed still after the bedroom was 93 min (a typical day: 27 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "13:48"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-27",
+   "kettle": [
+    [
+     "morning",
+     "07:46",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "12:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-03-28",
+   "kettle": [
+    [
+     "morning",
+     "08:31",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 08:21 (usually around 07:10). Last movement: bathroom at 08:30."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-30",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-03-31",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-03",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-06",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:42"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-10",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-11",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-12",
+   "kettle": [
+    [
+     "stillness",
+     "19:12",
+     "No movement for 81 minutes since the workarea at 17:50. In the last 28 days, the longest she ever stayed still after the workarea was 65 min (a typical day: 6 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-13",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:45"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:42"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-18",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-24",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-25",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-26",
+   "kettle": [
+    [
+     "stillness",
+     "20:12",
+     "No movement for 45 minutes since the bathroom at 19:26. In the last 28 days, the longest she ever stayed still after the bathroom was 16 min (a typical day: 9 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-27",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-04-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:54"
+    ],
+    [
+     "still",
+     "19:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-04-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:28"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-06",
+   "kettle": [
+    [
+     "stillness",
+     "13:26",
+     "No movement for 73 minutes since the bathroom at 12:12. In the last 28 days, the longest she ever stayed still after the bathroom was 58 min (a typical day: 9 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "15:13"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-11",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:20"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "18:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:43"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-18",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:56"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-23",
+   "kettle": [
+    [
+     "stillness",
+     "15:29",
+     "No movement for 51 minutes since the workarea at 14:37. In the last 28 days, the longest she ever stayed still after the workarea was 38 min (a typical day: 9 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-25",
+   "kettle": [
+    [
+     "morning",
+     "08:47",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 08:24 (usually around 08:00). Last movement: bedroom at 08:37."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-26",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-05-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:24"
+    ],
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:44"
+    ]
+   ]
+  },
+  {
+   "day": "2012-05-31",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-01",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-02",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:38"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-04",
+   "kettle": [
+    [
+     "stillness",
+     "19:46",
+     "No movement for 76 minutes since the workarea at 18:29. In the last 28 days, the longest she ever stayed still after the workarea was 60 min (a typical day: 8 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-05",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-06",
+   "kettle": [
+    [
+     "stillness",
+     "14:40",
+     "No movement for 61 minutes since the livingroom at 13:38. In the last 26 days, the longest she ever stayed still after the livingroom was 47 min (a typical day: 14 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-08",
+   "kettle": [
+    [
+     "stillness",
+     "20:31",
+     "No movement for 50 minutes since the bathroom at 19:40. In the last 28 days, the longest she ever stayed still after the bathroom was 37 min (a typical day: 12 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-09",
+   "kettle": [
+    [
+     "morning",
+     "08:43",
+     "No kitchen activity yet. On 8 of the last 8 weekends she was in the kitchen by 08:52 (usually around 07:10). Last movement: bathroom at 08:42."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-10",
+   "kettle": [
+    [
+     "stillness",
+     "16:04",
+     "No movement for 184 minutes since the bedroom at 12:59. In the last 28 days, the longest she ever stayed still after the bedroom was 159 min (a typical day: 42 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "16:00"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:43"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:10"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-14",
+   "kettle": [
+    [
+     "stillness",
+     "18:38",
+     "No movement for 45 minutes since the diningroom at 17:52. In the last 28 days, the longest she ever stayed still after the diningroom was 12 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:47"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:55"
+    ],
+    [
+     "still",
+     "19:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-20",
+   "kettle": [
+    [
+     "morning",
+     "09:18",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:54"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-23",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-24",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:26"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:38"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:38"
+    ]
+   ]
+  },
+  {
+   "day": "2012-06-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-06-30",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-01",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:50"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-04",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:35"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:19"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-06",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:13"
+    ],
+    [
+     "still",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-09",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-10",
+   "kettle": [
+    [
+     "stillness",
+     "19:42",
+     "No movement for 136 minutes since the livingroom at 17:25. In the last 26 days, the longest she ever stayed still after the livingroom was 115 min (a typical day: 11 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-12",
+   "kettle": [
+    [
+     "morning",
+     "08:51",
+     "No kitchen activity yet. On 19 of the last 19 weekdays she was in the kitchen by 08:27 (usually around 07:25). Last movement: bathroom at 08:50."
+    ],
+    [
+     "stillness",
+     "15:40",
+     "No movement for 68 minutes since the workarea at 14:31. In the last 28 days, the longest she ever stayed still after the workarea was 53 min (a typical day: 11 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-13",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:48"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-16",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-18",
+   "kettle": [
+    [
+     "morning",
+     "08:55",
+     "No kitchen activity yet. On 19 of the last 19 weekdays she was in the kitchen by 08:57 (usually around 07:34). Last movement: bathroom at 08:54."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-23",
+   "kettle": [
+    [
+     "stillness",
+     "20:10",
+     "No movement for 202 minutes since the kitchen at 16:47. In the last 28 days, the longest she ever stayed still after the kitchen was 175 min (a typical day: 13 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:48"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-24",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-25",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-27",
+   "kettle": [
+    [
+     "stillness",
+     "19:47",
+     "No movement for 45 minutes since the diningroom at 19:01. In the last 28 days, the longest she ever stayed still after the diningroom was 28 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-28",
+   "kettle": [
+    [
+     "morning",
+     "09:22",
+     "No kitchen activity yet. On 8 of the last 8 weekends she was in the kitchen by 08:59 (usually around 07:43). Last movement: bedroom at 09:21."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-07-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "13:51"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:28"
+    ]
+   ]
+  },
+  {
+   "day": "2012-07-31",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-03",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-04",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:42"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-06",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-08",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-09",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:33"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-10",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-11",
+   "kettle": [
+    [
+     "stillness",
+     "19:43",
+     "No movement for 45 minutes since the bathroom at 18:57. In the last 28 days, the longest she ever stayed still after the bathroom was 17 min (a typical day: 12 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:32"
+    ],
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-14",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:29"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:22"
+    ],
+    [
+     "still",
+     "20:05"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-17",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-18",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:58"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-23",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-24",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-25",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-08-27",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-28",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-30",
+   "kettle": [
+    [
+     "stillness",
+     "18:51",
+     "No movement for 107 minutes since the bedroom at 17:03. In the last 28 days, the longest she ever stayed still after the bedroom was 89 min (a typical day: 44 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-08-31",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-01",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-02",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:12"
+    ],
+    [
+     "still",
+     "19:30"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-04",
+   "kettle": [
+    [
+     "morning",
+     "09:41",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 09:27 (usually around 07:58). Last movement: bedroom at 09:23."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-07",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-08",
+   "kettle": [
+    [
+     "morning",
+     "09:19",
+     "No kitchen activity yet. On 8 of the last 8 weekends she was in the kitchen by 08:55 (usually around 07:22). Last movement: bathroom at 09:17."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-09",
+   "kettle": [
+    [
+     "stillness",
+     "20:30",
+     "No movement for 145 minutes since the kitchen at 18:04. In the last 28 days, the longest she ever stayed still after the kitchen was 123 min (a typical day: 14 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "11:55"
+    ],
+    [
+     "still",
+     "16:13"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-10",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:44"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-12",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:25"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-14",
+   "kettle": [
+    [
+     "stillness",
+     "20:09",
+     "No movement for 45 minutes since the diningroom at 19:23. In the last 28 days, the longest she ever stayed still after the diningroom was 14 min (a typical day: 1 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:01"
+    ],
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-18",
+   "kettle": [
+    [
+     "stillness",
+     "15:53",
+     "No movement for 45 minutes since the workarea at 15:07. In the last 28 days, the longest she ever stayed still after the workarea was 32 min (a typical day: 6 min)."
+    ],
+    [
+     "stillness",
+     "20:00",
+     "No movement for 179 minutes since the kitchen at 17:00. In the last 28 days, the longest she ever stayed still after the kitchen was 154 min (a typical day: 14 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "20:01"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-19",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "18:17"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-20",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:04"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-21",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-22",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:39"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-23",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-24",
+   "kettle": [
+    [
+     "stillness",
+     "18:57",
+     "No movement for 73 minutes since the livingroom at 17:43. In the last 25 days, the longest she ever stayed still after the livingroom was 58 min (a typical day: 11 min)."
+    ]
+   ],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:43"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:44"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-09-29",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-09-30",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-01",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:40"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-02",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "16:29"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-04",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "15:00"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-05",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:41"
+    ],
+    [
+     "still",
+     "19:32"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-06",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:45"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-07",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "14:30"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-08",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-09",
+   "kettle": [
+    [
+     "morning",
+     "09:17",
+     "No kitchen activity yet. On 20 of the last 20 weekdays she was in the kitchen by 08:57 (usually around 07:50). Last movement: workarea at 09:12."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-10",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-11",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:50"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-12",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-13",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:37"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-14",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:45"
+    ],
+    [
+     "still",
+     "15:56"
+    ],
+    [
+     "still",
+     "19:46"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-15",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:31"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-16",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:45"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-17",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:29"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-18",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "12:18"
+    ],
+    [
+     "still",
+     "19:48"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-19",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-20",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-21",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "11:51"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-22",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-23",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:01"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-24",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-25",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:18"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-26",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:21"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-27",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:34"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-28",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:04"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-29",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "20:20"
+    ]
+   ]
+  },
+  {
+   "day": "2012-10-30",
+   "kettle": [],
+   "fixed": []
+  },
+  {
+   "day": "2012-10-31",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "19:41"
+    ]
+   ]
+  },
+  {
+   "day": "2012-11-01",
+   "kettle": [
+    [
+     "morning",
+     "09:42",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "19:15"
+    ]
+   ]
+  },
+  {
+   "day": "2012-11-02",
+   "kettle": [
+    [
+     "stillness",
+     "18:08",
+     "No movement for 45 minutes since the bathroom at 17:22. In the last 28 days, the longest she ever stayed still after the bathroom was 23 min (a typical day: 10 min)."
+    ]
+   ],
+   "fixed": [
+    [
+     "still",
+     "16:18"
+    ]
+   ]
+  },
+  {
+   "day": "2012-11-03",
+   "kettle": [],
+   "fixed": [
+    [
+     "still",
+     "09:08"
+    ],
+    [
+     "still",
+     "18:10"
+    ]
+   ]
+  },
+  {
+   "day": "2012-11-04",
+   "kettle": [
+    [
+     "morning",
+     "09:33",
+     "No kitchen activity and no movement at all today."
+    ]
+   ],
+   "fixed": [
+    [
+     "morning",
+     "10:00"
+    ]
+   ]
+  }
+ ],
+ "scripted": {
+  "no_morning": [
+   {
+    "day": "2011-07-14",
+    "kettle_min": 147,
+    "fixed_min": 149
+   },
+   {
+    "day": "2011-07-15",
+    "kettle_min": 147,
+    "fixed_min": 171
+   },
+   {
+    "day": "2011-07-16",
+    "kettle_min": 144,
+    "fixed_min": 143
+   },
+   {
+    "day": "2011-07-17",
+    "kettle_min": 144,
+    "fixed_min": 129
+   },
+   {
+    "day": "2011-07-19",
+    "kettle_min": 147,
+    "fixed_min": 167
+   },
+   {
+    "day": "2011-07-20",
+    "kettle_min": 147,
+    "fixed_min": 122
+   },
+   {
+    "day": "2011-07-21",
+    "kettle_min": 147,
+    "fixed_min": 169
+   },
+   {
+    "day": "2011-07-22",
+    "kettle_min": 145,
+    "fixed_min": 179
+   },
+   {
+    "day": "2011-07-23",
+    "kettle_min": 144,
+    "fixed_min": 176
+   },
+   {
+    "day": "2011-07-24",
+    "kettle_min": 140,
+    "fixed_min": 153
+   },
+   {
+    "day": "2011-07-25",
+    "kettle_min": 145,
+    "fixed_min": 149
+   },
+   {
+    "day": "2011-07-26",
+    "kettle_min": 141,
+    "fixed_min": 146
+   },
+   {
+    "day": "2011-07-27",
+    "kettle_min": 143,
+    "fixed_min": 168
+   },
+   {
+    "day": "2011-07-28",
+    "kettle_min": 143,
+    "fixed_min": 156
+   },
+   {
+    "day": "2011-07-29",
+    "kettle_min": 143,
+    "fixed_min": 123
+   },
+   {
+    "day": "2011-07-30",
+    "kettle_min": 140,
+    "fixed_min": 138
+   },
+   {
+    "day": "2011-08-01",
+    "kettle_min": 143,
+    "fixed_min": 167
+   },
+   {
+    "day": "2011-08-04",
+    "kettle_min": 143,
+    "fixed_min": 179
+   },
+   {
+    "day": "2011-08-05",
+    "kettle_min": 146,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-06",
+    "kettle_min": 140,
+    "fixed_min": 147
+   },
+   {
+    "day": "2011-08-07",
+    "kettle_min": 142,
+    "fixed_min": 164
+   },
+   {
+    "day": "2011-08-08",
+    "kettle_min": null,
+    "fixed_min": 121
+   },
+   {
+    "day": "2011-08-09",
+    "kettle_min": 147,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-10",
+    "kettle_min": 147,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-11",
+    "kettle_min": 147,
+    "fixed_min": 149
+   },
+   {
+    "day": "2011-08-12",
+    "kettle_min": 147,
+    "fixed_min": 162
+   },
+   {
+    "day": "2011-08-13",
+    "kettle_min": 142,
+    "fixed_min": 153
+   },
+   {
+    "day": "2011-08-14",
+    "kettle_min": 192,
+    "fixed_min": 154
+   },
+   {
+    "day": "2011-08-15",
+    "kettle_min": 147,
+    "fixed_min": 131
+   },
+   {
+    "day": "2011-08-16",
+    "kettle_min": 163,
+    "fixed_min": 177
+   },
+   {
+    "day": "2011-08-17",
+    "kettle_min": 163,
+    "fixed_min": 179
+   },
+   {
+    "day": "2011-08-18",
+    "kettle_min": 163,
+    "fixed_min": 127
+   },
+   {
+    "day": "2011-08-19",
+    "kettle_min": 163,
+    "fixed_min": 155
+   },
+   {
+    "day": "2011-08-20",
+    "kettle_min": 192,
+    "fixed_min": 146
+   },
+   {
+    "day": "2011-08-21",
+    "kettle_min": 192,
+    "fixed_min": 143
+   },
+   {
+    "day": "2011-08-22",
+    "kettle_min": 163,
+    "fixed_min": 179
+   },
+   {
+    "day": "2011-08-23",
+    "kettle_min": 163,
+    "fixed_min": 176
+   },
+   {
+    "day": "2011-08-24",
+    "kettle_min": 163,
+    "fixed_min": 140
+   },
+   {
+    "day": "2011-08-25",
+    "kettle_min": 163,
+    "fixed_min": 157
+   },
+   {
+    "day": "2011-08-26",
+    "kettle_min": 163,
+    "fixed_min": 165
+   },
+   {
+    "day": "2011-08-27",
+    "kettle_min": 192,
+    "fixed_min": 135
+   },
+   {
+    "day": "2011-08-28",
+    "kettle_min": 193,
+    "fixed_min": 165
+   },
+   {
+    "day": "2011-08-29",
+    "kettle_min": 163,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-30",
+    "kettle_min": 163,
+    "fixed_min": 158
+   },
+   {
+    "day": "2011-08-31",
+    "kettle_min": 163,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-02",
+    "kettle_min": 162,
+    "fixed_min": 162
+   },
+   {
+    "day": "2011-09-03",
+    "kettle_min": 193,
+    "fixed_min": 145
+   },
+   {
+    "day": "2011-09-04",
+    "kettle_min": 207,
+    "fixed_min": 133
+   },
+   {
+    "day": "2011-09-05",
+    "kettle_min": 162,
+    "fixed_min": 168
+   },
+   {
+    "day": "2011-09-06",
+    "kettle_min": 184,
+    "fixed_min": 131
+   },
+   {
+    "day": "2011-09-07",
+    "kettle_min": 184,
+    "fixed_min": 158
+   },
+   {
+    "day": "2011-09-08",
+    "kettle_min": 184,
+    "fixed_min": 179
+   },
+   {
+    "day": "2011-09-09",
+    "kettle_min": 195,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-10",
+    "kettle_min": 207,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-09-11",
+    "kettle_min": 175,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-09-12",
+    "kettle_min": 195,
+    "fixed_min": 143
+   },
+   {
+    "day": "2011-09-13",
+    "kettle_min": 195,
+    "fixed_min": 175
+   },
+   {
+    "day": "2011-09-14",
+    "kettle_min": 195,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-16",
+    "kettle_min": 195,
+    "fixed_min": 144
+   },
+   {
+    "day": "2011-09-17",
+    "kettle_min": 175,
+    "fixed_min": 161
+   },
+   {
+    "day": "2011-09-18",
+    "kettle_min": 194,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-09-19",
+    "kettle_min": 195,
+    "fixed_min": 161
+   },
+   {
+    "day": "2011-09-20",
+    "kettle_min": 195,
+    "fixed_min": 153
+   },
+   {
+    "day": "2011-09-21",
+    "kettle_min": 195,
+    "fixed_min": 126
+   },
+   {
+    "day": "2011-09-22",
+    "kettle_min": 195,
+    "fixed_min": 162
+   },
+   {
+    "day": "2011-09-23",
+    "kettle_min": 195,
+    "fixed_min": 156
+   },
+   {
+    "day": "2011-09-24",
+    "kettle_min": 194,
+    "fixed_min": 154
+   },
+   {
+    "day": "2011-09-25",
+    "kettle_min": 194,
+    "fixed_min": 175
+   },
+   {
+    "day": "2011-09-27",
+    "kettle_min": 195,
+    "fixed_min": 121
+   },
+   {
+    "day": "2011-10-01",
+    "kettle_min": 194,
+    "fixed_min": 173
+   },
+   {
+    "day": "2011-10-02",
+    "kettle_min": 184,
+    "fixed_min": 169
+   },
+   {
+    "day": "2011-10-03",
+    "kettle_min": 193,
+    "fixed_min": 173
+   },
+   {
+    "day": "2011-10-05",
+    "kettle_min": 179,
+    "fixed_min": 121
+   },
+   {
+    "day": "2011-10-06",
+    "kettle_min": null,
+    "fixed_min": 148
+   },
+   {
+    "day": "2011-10-07",
+    "kettle_min": 179,
+    "fixed_min": 129
+   },
+   {
+    "day": "2011-10-08",
+    "kettle_min": 184,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-10",
+    "kettle_min": 179,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-12",
+    "kettle_min": 179,
+    "fixed_min": 155
+   },
+   {
+    "day": "2011-10-13",
+    "kettle_min": 178,
+    "fixed_min": 121
+   },
+   {
+    "day": "2011-10-14",
+    "kettle_min": 178,
+    "fixed_min": 160
+   },
+   {
+    "day": "2011-10-15",
+    "kettle_min": 185,
+    "fixed_min": 125
+   },
+   {
+    "day": "2011-10-17",
+    "kettle_min": 178,
+    "fixed_min": 171
+   },
+   {
+    "day": "2011-10-18",
+    "kettle_min": 178,
+    "fixed_min": 158
+   },
+   {
+    "day": "2011-10-19",
+    "kettle_min": 178,
+    "fixed_min": 127
+   },
+   {
+    "day": "2011-10-20",
+    "kettle_min": 178,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-21",
+    "kettle_min": 167,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-22",
+    "kettle_min": 161,
+    "fixed_min": 135
+   },
+   {
+    "day": "2011-10-23",
+    "kettle_min": 161,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-24",
+    "kettle_min": 167,
+    "fixed_min": 165
+   },
+   {
+    "day": "2011-10-25",
+    "kettle_min": 167,
+    "fixed_min": 145
+   },
+   {
+    "day": "2011-10-26",
+    "kettle_min": 167,
+    "fixed_min": 166
+   },
+   {
+    "day": "2011-10-27",
+    "kettle_min": 167,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-28",
+    "kettle_min": 167,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-29",
+    "kettle_min": 161,
+    "fixed_min": 178
+   },
+   {
+    "day": "2011-10-30",
+    "kettle_min": 158,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-10-31",
+    "kettle_min": 167,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-01",
+    "kettle_min": 167,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-02",
+    "kettle_min": 167,
+    "fixed_min": 158
+   },
+   {
+    "day": "2011-11-03",
+    "kettle_min": 148,
+    "fixed_min": 152
+   },
+   {
+    "day": "2011-11-04",
+    "kettle_min": 147,
+    "fixed_min": 167
+   },
+   {
+    "day": "2011-11-06",
+    "kettle_min": 143,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-07",
+    "kettle_min": 147,
+    "fixed_min": 167
+   },
+   {
+    "day": "2011-11-08",
+    "kettle_min": 147,
+    "fixed_min": 161
+   },
+   {
+    "day": "2011-11-09",
+    "kettle_min": 147,
+    "fixed_min": 175
+   },
+   {
+    "day": "2011-11-10",
+    "kettle_min": 147,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-11",
+    "kettle_min": 149,
+    "fixed_min": 168
+   },
+   {
+    "day": "2011-11-12",
+    "kettle_min": 143,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-13",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-11-14",
+    "kettle_min": 149,
+    "fixed_min": 130
+   },
+   {
+    "day": "2011-11-15",
+    "kettle_min": 163,
+    "fixed_min": 122
+   },
+   {
+    "day": "2011-11-16",
+    "kettle_min": 163,
+    "fixed_min": 159
+   },
+   {
+    "day": "2011-11-17",
+    "kettle_min": 165,
+    "fixed_min": 178
+   },
+   {
+    "day": "2011-11-18",
+    "kettle_min": 165,
+    "fixed_min": 173
+   },
+   {
+    "day": "2011-12-03",
+    "kettle_min": 134,
+    "fixed_min": 240
+   },
+   {
+    "day": "2011-12-04",
+    "kettle_min": 223,
+    "fixed_min": 143
+   },
+   {
+    "day": "2011-12-05",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-06",
+    "kettle_min": 165,
+    "fixed_min": 124
+   },
+   {
+    "day": "2011-12-08",
+    "kettle_min": 165,
+    "fixed_min": 158
+   },
+   {
+    "day": "2011-12-09",
+    "kettle_min": 165,
+    "fixed_min": 132
+   },
+   {
+    "day": "2011-12-10",
+    "kettle_min": 223,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-11",
+    "kettle_min": 222,
+    "fixed_min": 172
+   },
+   {
+    "day": "2011-12-12",
+    "kettle_min": null,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-13",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-14",
+    "kettle_min": 165,
+    "fixed_min": 154
+   },
+   {
+    "day": "2011-12-15",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-16",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-17",
+    "kettle_min": 220,
+    "fixed_min": 120
+   },
+   {
+    "day": "2011-12-18",
+    "kettle_min": 220,
+    "fixed_min": 139
+   },
+   {
+    "day": "2011-12-19",
+    "kettle_min": 165,
+    "fixed_min": 149
+   },
+   {
+    "day": "2011-12-20",
+    "kettle_min": 165,
+    "fixed_min": 178
+   },
+   {
+    "day": "2011-12-21",
+    "kettle_min": 165,
+    "fixed_min": 122
+   },
+   {
+    "day": "2011-12-22",
+    "kettle_min": 165,
+    "fixed_min": 126
+   },
+   {
+    "day": "2011-12-23",
+    "kettle_min": 163,
+    "fixed_min": 176
+   },
+   {
+    "day": "2011-12-26",
+    "kettle_min": 163,
+    "fixed_min": 240
+   },
+   {
+    "day": "2011-12-27",
+    "kettle_min": 165,
+    "fixed_min": 129
+   },
+   {
+    "day": "2011-12-28",
+    "kettle_min": 165,
+    "fixed_min": 144
+   },
+   {
+    "day": "2011-12-29",
+    "kettle_min": 165,
+    "fixed_min": 166
+   },
+   {
+    "day": "2011-12-31",
+    "kettle_min": 227,
+    "fixed_min": 155
+   },
+   {
+    "day": "2012-01-01",
+    "kettle_min": 240,
+    "fixed_min": 131
+   },
+   {
+    "day": "2012-01-02",
+    "kettle_min": 170,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-01-03",
+    "kettle_min": 163,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-01-05",
+    "kettle_min": 163,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-01-06",
+    "kettle_min": 163,
+    "fixed_min": 155
+   },
+   {
+    "day": "2012-01-07",
+    "kettle_min": 167,
+    "fixed_min": 157
+   },
+   {
+    "day": "2012-01-08",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-01-09",
+    "kettle_min": 170,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-10",
+    "kettle_min": 163,
+    "fixed_min": 158
+   },
+   {
+    "day": "2012-01-11",
+    "kettle_min": null,
+    "fixed_min": 137
+   },
+   {
+    "day": "2012-01-12",
+    "kettle_min": 163,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-01-13",
+    "kettle_min": 163,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-01-14",
+    "kettle_min": 168,
+    "fixed_min": 130
+   },
+   {
+    "day": "2012-01-15",
+    "kettle_min": 166,
+    "fixed_min": 144
+   },
+   {
+    "day": "2012-01-16",
+    "kettle_min": 170,
+    "fixed_min": 176
+   },
+   {
+    "day": "2012-01-17",
+    "kettle_min": 163,
+    "fixed_min": 158
+   },
+   {
+    "day": "2012-01-18",
+    "kettle_min": 163,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-01-20",
+    "kettle_min": 134,
+    "fixed_min": 128
+   },
+   {
+    "day": "2012-01-22",
+    "kettle_min": 166,
+    "fixed_min": 170
+   },
+   {
+    "day": "2012-01-23",
+    "kettle_min": 142,
+    "fixed_min": 155
+   },
+   {
+    "day": "2012-01-24",
+    "kettle_min": 134,
+    "fixed_min": 131
+   },
+   {
+    "day": "2012-01-25",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-01-26",
+    "kettle_min": 134,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-01-28",
+    "kettle_min": 166,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-01-29",
+    "kettle_min": 131,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-01-30",
+    "kettle_min": 134,
+    "fixed_min": 138
+   },
+   {
+    "day": "2012-01-31",
+    "kettle_min": 134,
+    "fixed_min": 123
+   },
+   {
+    "day": "2012-02-02",
+    "kettle_min": 134,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-02-03",
+    "kettle_min": 134,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-02-04",
+    "kettle_min": 131,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-02-05",
+    "kettle_min": 131,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-02-06",
+    "kettle_min": 134,
+    "fixed_min": 125
+   },
+   {
+    "day": "2012-02-07",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-02-08",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-02-11",
+    "kettle_min": 131,
+    "fixed_min": 170
+   },
+   {
+    "day": "2012-02-12",
+    "kettle_min": 129,
+    "fixed_min": 129
+   },
+   {
+    "day": "2012-02-13",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-02-14",
+    "kettle_min": 134,
+    "fixed_min": 167
+   },
+   {
+    "day": "2012-02-16",
+    "kettle_min": 134,
+    "fixed_min": 159
+   },
+   {
+    "day": "2012-02-17",
+    "kettle_min": 134,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-02-18",
+    "kettle_min": 117,
+    "fixed_min": 132
+   },
+   {
+    "day": "2012-02-19",
+    "kettle_min": 117,
+    "fixed_min": 149
+   },
+   {
+    "day": "2012-02-21",
+    "kettle_min": 128,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-22",
+    "kettle_min": 128,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-02-23",
+    "kettle_min": 119,
+    "fixed_min": 167
+   },
+   {
+    "day": "2012-02-24",
+    "kettle_min": 114,
+    "fixed_min": 124
+   },
+   {
+    "day": "2012-02-25",
+    "kettle_min": 96,
+    "fixed_min": 150
+   },
+   {
+    "day": "2012-02-28",
+    "kettle_min": 114,
+    "fixed_min": 137
+   },
+   {
+    "day": "2012-02-29",
+    "kettle_min": 114,
+    "fixed_min": 149
+   },
+   {
+    "day": "2012-03-01",
+    "kettle_min": 114,
+    "fixed_min": 163
+   },
+   {
+    "day": "2012-03-02",
+    "kettle_min": 114,
+    "fixed_min": 168
+   },
+   {
+    "day": "2012-03-03",
+    "kettle_min": 96,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-03-05",
+    "kettle_min": 114,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-06",
+    "kettle_min": 114,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-03-07",
+    "kettle_min": 99,
+    "fixed_min": 171
+   },
+   {
+    "day": "2012-03-08",
+    "kettle_min": 99,
+    "fixed_min": 128
+   },
+   {
+    "day": "2012-03-09",
+    "kettle_min": 99,
+    "fixed_min": 168
+   },
+   {
+    "day": "2012-03-10",
+    "kettle_min": 96,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-11",
+    "kettle_min": 143,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-12",
+    "kettle_min": 99,
+    "fixed_min": 162
+   },
+   {
+    "day": "2012-03-14",
+    "kettle_min": 99,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-03-15",
+    "kettle_min": 100,
+    "fixed_min": 123
+   },
+   {
+    "day": "2012-03-16",
+    "kettle_min": 100,
+    "fixed_min": 151
+   },
+   {
+    "day": "2012-03-17",
+    "kettle_min": 146,
+    "fixed_min": 136
+   },
+   {
+    "day": "2012-03-18",
+    "kettle_min": 148,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-03-19",
+    "kettle_min": 103,
+    "fixed_min": 156
+   },
+   {
+    "day": "2012-03-20",
+    "kettle_min": 103,
+    "fixed_min": 166
+   },
+   {
+    "day": "2012-03-22",
+    "kettle_min": null,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-03-23",
+    "kettle_min": 103,
+    "fixed_min": 163
+   },
+   {
+    "day": "2012-03-25",
+    "kettle_min": 148,
+    "fixed_min": 140
+   },
+   {
+    "day": "2012-03-26",
+    "kettle_min": 103,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-03-27",
+    "kettle_min": 106,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-03-28",
+    "kettle_min": 151,
+    "fixed_min": 166
+   },
+   {
+    "day": "2012-03-29",
+    "kettle_min": 166,
+    "fixed_min": 131
+   },
+   {
+    "day": "2012-03-30",
+    "kettle_min": 166,
+    "fixed_min": 152
+   },
+   {
+    "day": "2012-03-31",
+    "kettle_min": 148,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-04-01",
+    "kettle_min": 166,
+    "fixed_min": 174
+   },
+   {
+    "day": "2012-04-02",
+    "kettle_min": 179,
+    "fixed_min": 145
+   },
+   {
+    "day": "2012-04-03",
+    "kettle_min": 184,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-04",
+    "kettle_min": 184,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-05",
+    "kettle_min": 186,
+    "fixed_min": 163
+   },
+   {
+    "day": "2012-04-06",
+    "kettle_min": 186,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-04-07",
+    "kettle_min": 166,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-04-08",
+    "kettle_min": 164,
+    "fixed_min": 169
+   },
+   {
+    "day": "2012-04-09",
+    "kettle_min": 186,
+    "fixed_min": 170
+   },
+   {
+    "day": "2012-04-10",
+    "kettle_min": 186,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-11",
+    "kettle_min": 186,
+    "fixed_min": 162
+   },
+   {
+    "day": "2012-04-12",
+    "kettle_min": 186,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-04-13",
+    "kettle_min": 186,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-15",
+    "kettle_min": 164,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-17",
+    "kettle_min": 186,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-04-19",
+    "kettle_min": 186,
+    "fixed_min": 148
+   },
+   {
+    "day": "2012-04-20",
+    "kettle_min": 186,
+    "fixed_min": 138
+   },
+   {
+    "day": "2012-04-21",
+    "kettle_min": 164,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-04-22",
+    "kettle_min": 164,
+    "fixed_min": 153
+   },
+   {
+    "day": "2012-04-23",
+    "kettle_min": 186,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-04-24",
+    "kettle_min": 186,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-04-25",
+    "kettle_min": 186,
+    "fixed_min": 136
+   },
+   {
+    "day": "2012-04-27",
+    "kettle_min": 186,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-04-28",
+    "kettle_min": 164,
+    "fixed_min": 176
+   },
+   {
+    "day": "2012-04-29",
+    "kettle_min": 165,
+    "fixed_min": 153
+   },
+   {
+    "day": "2012-04-30",
+    "kettle_min": 186,
+    "fixed_min": 158
+   },
+   {
+    "day": "2012-05-01",
+    "kettle_min": 182,
+    "fixed_min": 153
+   },
+   {
+    "day": "2012-05-02",
+    "kettle_min": 182,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-05-03",
+    "kettle_min": 167,
+    "fixed_min": 136
+   },
+   {
+    "day": "2012-05-04",
+    "kettle_min": 167,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-05-05",
+    "kettle_min": 165,
+    "fixed_min": 169
+   },
+   {
+    "day": "2012-05-06",
+    "kettle_min": 179,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-05-07",
+    "kettle_min": 167,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-05-08",
+    "kettle_min": 167,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-05-09",
+    "kettle_min": 164,
+    "fixed_min": 139
+   },
+   {
+    "day": "2012-05-10",
+    "kettle_min": 165,
+    "fixed_min": 152
+   },
+   {
+    "day": "2012-05-11",
+    "kettle_min": 165,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-05-12",
+    "kettle_min": 179,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-05-13",
+    "kettle_min": 193,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-05-14",
+    "kettle_min": 165,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-05-15",
+    "kettle_min": 165,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-05-17",
+    "kettle_min": 166,
+    "fixed_min": 140
+   },
+   {
+    "day": "2012-05-18",
+    "kettle_min": 166,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-05-20",
+    "kettle_min": 193,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-05-22",
+    "kettle_min": 166,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-23",
+    "kettle_min": 167,
+    "fixed_min": 137
+   },
+   {
+    "day": "2012-05-24",
+    "kettle_min": 167,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-05-25",
+    "kettle_min": 167,
+    "fixed_min": 134
+   },
+   {
+    "day": "2012-05-26",
+    "kettle_min": 193,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-05-27",
+    "kettle_min": 193,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-05-28",
+    "kettle_min": 170,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-05-29",
+    "kettle_min": 192,
+    "fixed_min": 167
+   },
+   {
+    "day": "2012-05-30",
+    "kettle_min": 198,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-05-31",
+    "kettle_min": 198,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-06-01",
+    "kettle_min": 198,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-06-02",
+    "kettle_min": 193,
+    "fixed_min": 130
+   },
+   {
+    "day": "2012-06-03",
+    "kettle_min": 163,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-06-04",
+    "kettle_min": 198,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-05",
+    "kettle_min": 198,
+    "fixed_min": 123
+   },
+   {
+    "day": "2012-06-06",
+    "kettle_min": 198,
+    "fixed_min": 129
+   },
+   {
+    "day": "2012-06-07",
+    "kettle_min": 198,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-06-08",
+    "kettle_min": 198,
+    "fixed_min": 165
+   },
+   {
+    "day": "2012-06-09",
+    "kettle_min": 163,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-10",
+    "kettle_min": 164,
+    "fixed_min": 166
+   },
+   {
+    "day": "2012-06-11",
+    "kettle_min": 198,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-12",
+    "kettle_min": 198,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-06-13",
+    "kettle_min": 198,
+    "fixed_min": 150
+   },
+   {
+    "day": "2012-06-14",
+    "kettle_min": 198,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-06-15",
+    "kettle_min": 198,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-06-21",
+    "kettle_min": 198,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-06-22",
+    "kettle_min": 198,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-24",
+    "kettle_min": 159,
+    "fixed_min": 174
+   },
+   {
+    "day": "2012-06-25",
+    "kettle_min": 193,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-06-26",
+    "kettle_min": 193,
+    "fixed_min": 145
+   },
+   {
+    "day": "2012-06-27",
+    "kettle_min": 192,
+    "fixed_min": 139
+   },
+   {
+    "day": "2012-06-28",
+    "kettle_min": 184,
+    "fixed_min": 174
+   },
+   {
+    "day": "2012-06-29",
+    "kettle_min": 172,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-06-30",
+    "kettle_min": 167,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-01",
+    "kettle_min": 186,
+    "fixed_min": 167
+   },
+   {
+    "day": "2012-07-03",
+    "kettle_min": 172,
+    "fixed_min": 130
+   },
+   {
+    "day": "2012-07-05",
+    "kettle_min": 172,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-07-06",
+    "kettle_min": 169,
+    "fixed_min": 174
+   },
+   {
+    "day": "2012-07-07",
+    "kettle_min": 187,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-07-08",
+    "kettle_min": 201,
+    "fixed_min": 165
+   },
+   {
+    "day": "2012-07-09",
+    "kettle_min": 169,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-07-10",
+    "kettle_min": 169,
+    "fixed_min": 142
+   },
+   {
+    "day": "2012-07-11",
+    "kettle_min": 171,
+    "fixed_min": 169
+   },
+   {
+    "day": "2012-07-12",
+    "kettle_min": 171,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-07-13",
+    "kettle_min": 175,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-07-14",
+    "kettle_min": 191,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-15",
+    "kettle_min": 202,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-07-16",
+    "kettle_min": 178,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-07-17",
+    "kettle_min": 176,
+    "fixed_min": 122
+   },
+   {
+    "day": "2012-07-18",
+    "kettle_min": 175,
+    "fixed_min": 168
+   },
+   {
+    "day": "2012-07-19",
+    "kettle_min": 202,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-07-20",
+    "kettle_min": 202,
+    "fixed_min": 142
+   },
+   {
+    "day": "2012-07-21",
+    "kettle_min": 202,
+    "fixed_min": 141
+   },
+   {
+    "day": "2012-07-22",
+    "kettle_min": 202,
+    "fixed_min": 135
+   },
+   {
+    "day": "2012-07-23",
+    "kettle_min": 202,
+    "fixed_min": 124
+   },
+   {
+    "day": "2012-07-24",
+    "kettle_min": 202,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-07-25",
+    "kettle_min": 202,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-07-26",
+    "kettle_min": 202,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-07-27",
+    "kettle_min": 202,
+    "fixed_min": 151
+   },
+   {
+    "day": "2012-07-28",
+    "kettle_min": 202,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-07-29",
+    "kettle_min": 226,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-07-31",
+    "kettle_min": 202,
+    "fixed_min": 143
+   },
+   {
+    "day": "2012-08-01",
+    "kettle_min": 202,
+    "fixed_min": 157
+   },
+   {
+    "day": "2012-08-03",
+    "kettle_min": 202,
+    "fixed_min": 170
+   },
+   {
+    "day": "2012-08-04",
+    "kettle_min": 226,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-08-05",
+    "kettle_min": 224,
+    "fixed_min": 162
+   },
+   {
+    "day": "2012-08-06",
+    "kettle_min": 202,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-08-07",
+    "kettle_min": 202,
+    "fixed_min": 176
+   },
+   {
+    "day": "2012-08-08",
+    "kettle_min": 202,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-08-09",
+    "kettle_min": 202,
+    "fixed_min": 145
+   },
+   {
+    "day": "2012-08-10",
+    "kettle_min": 212,
+    "fixed_min": 129
+   },
+   {
+    "day": "2012-08-11",
+    "kettle_min": 224,
+    "fixed_min": 153
+   },
+   {
+    "day": "2012-08-12",
+    "kettle_min": 208,
+    "fixed_min": 171
+   },
+   {
+    "day": "2012-08-13",
+    "kettle_min": 212,
+    "fixed_min": 163
+   },
+   {
+    "day": "2012-08-14",
+    "kettle_min": 212,
+    "fixed_min": 165
+   },
+   {
+    "day": "2012-08-15",
+    "kettle_min": 212,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-08-16",
+    "kettle_min": 212,
+    "fixed_min": 122
+   },
+   {
+    "day": "2012-08-17",
+    "kettle_min": 212,
+    "fixed_min": 155
+   },
+   {
+    "day": "2012-08-18",
+    "kettle_min": 208,
+    "fixed_min": 160
+   },
+   {
+    "day": "2012-08-19",
+    "kettle_min": 224,
+    "fixed_min": 132
+   },
+   {
+    "day": "2012-08-21",
+    "kettle_min": 212,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-08-23",
+    "kettle_min": 216,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-08-24",
+    "kettle_min": 216,
+    "fixed_min": 133
+   },
+   {
+    "day": "2012-08-25",
+    "kettle_min": 224,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-08-26",
+    "kettle_min": 199,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-08-27",
+    "kettle_min": 216,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-08-28",
+    "kettle_min": 216,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-08-30",
+    "kettle_min": 216,
+    "fixed_min": 140
+   },
+   {
+    "day": "2012-08-31",
+    "kettle_min": 216,
+    "fixed_min": 159
+   },
+   {
+    "day": "2012-09-01",
+    "kettle_min": 199,
+    "fixed_min": 148
+   },
+   {
+    "day": "2012-09-02",
+    "kettle_min": 199,
+    "fixed_min": 164
+   },
+   {
+    "day": "2012-09-03",
+    "kettle_min": 216,
+    "fixed_min": 132
+   },
+   {
+    "day": "2012-09-04",
+    "kettle_min": 221,
+    "fixed_min": 125
+   },
+   {
+    "day": "2012-09-05",
+    "kettle_min": 235,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-09-06",
+    "kettle_min": 235,
+    "fixed_min": 147
+   },
+   {
+    "day": "2012-09-07",
+    "kettle_min": 235,
+    "fixed_min": 170
+   },
+   {
+    "day": "2012-09-08",
+    "kettle_min": 199,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-09-10",
+    "kettle_min": 235,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-12",
+    "kettle_min": 235,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-09-13",
+    "kettle_min": 235,
+    "fixed_min": 162
+   },
+   {
+    "day": "2012-09-14",
+    "kettle_min": 235,
+    "fixed_min": 174
+   },
+   {
+    "day": "2012-09-15",
+    "kettle_min": 229,
+    "fixed_min": 160
+   },
+   {
+    "day": "2012-09-16",
+    "kettle_min": 229,
+    "fixed_min": 159
+   },
+   {
+    "day": "2012-09-18",
+    "kettle_min": 235,
+    "fixed_min": 172
+   },
+   {
+    "day": "2012-09-19",
+    "kettle_min": 235,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-09-20",
+    "kettle_min": 235,
+    "fixed_min": 153
+   },
+   {
+    "day": "2012-09-21",
+    "kettle_min": 235,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-09-22",
+    "kettle_min": 229,
+    "fixed_min": 146
+   },
+   {
+    "day": "2012-09-23",
+    "kettle_min": 232,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-09-24",
+    "kettle_min": 235,
+    "fixed_min": 138
+   },
+   {
+    "day": "2012-09-25",
+    "kettle_min": 235,
+    "fixed_min": 151
+   },
+   {
+    "day": "2012-09-27",
+    "kettle_min": 235,
+    "fixed_min": 129
+   },
+   {
+    "day": "2012-09-28",
+    "kettle_min": 235,
+    "fixed_min": 140
+   },
+   {
+    "day": "2012-09-29",
+    "kettle_min": 232,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-01",
+    "kettle_min": 235,
+    "fixed_min": 150
+   },
+   {
+    "day": "2012-10-02",
+    "kettle_min": 210,
+    "fixed_min": 178
+   },
+   {
+    "day": "2012-10-03",
+    "kettle_min": 202,
+    "fixed_min": 141
+   },
+   {
+    "day": "2012-10-04",
+    "kettle_min": 197,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-05",
+    "kettle_min": 197,
+    "fixed_min": 179
+   },
+   {
+    "day": "2012-10-06",
+    "kettle_min": 242,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-07",
+    "kettle_min": 226,
+    "fixed_min": 173
+   },
+   {
+    "day": "2012-10-08",
+    "kettle_min": 197,
+    "fixed_min": 156
+   },
+   {
+    "day": "2012-10-09",
+    "kettle_min": 197,
+    "fixed_min": 122
+   },
+   {
+    "day": "2012-10-10",
+    "kettle_min": 205,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-11",
+    "kettle_min": 205,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-12",
+    "kettle_min": 205,
+    "fixed_min": 144
+   },
+   {
+    "day": "2012-10-13",
+    "kettle_min": 226,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-14",
+    "kettle_min": 233,
+    "fixed_min": 123
+   },
+   {
+    "day": "2012-10-15",
+    "kettle_min": 222,
+    "fixed_min": 150
+   },
+   {
+    "day": "2012-10-17",
+    "kettle_min": 222,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-18",
+    "kettle_min": 222,
+    "fixed_min": 175
+   },
+   {
+    "day": "2012-10-19",
+    "kettle_min": 222,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-20",
+    "kettle_min": 233,
+    "fixed_min": 166
+   },
+   {
+    "day": "2012-10-21",
+    "kettle_min": 233,
+    "fixed_min": 167
+   },
+   {
+    "day": "2012-10-22",
+    "kettle_min": 222,
+    "fixed_min": 177
+   },
+   {
+    "day": "2012-10-24",
+    "kettle_min": 222,
+    "fixed_min": 169
+   },
+   {
+    "day": "2012-10-25",
+    "kettle_min": 222,
+    "fixed_min": 171
+   },
+   {
+    "day": "2012-10-27",
+    "kettle_min": 233,
+    "fixed_min": 163
+   },
+   {
+    "day": "2012-10-28",
+    "kettle_min": 213,
+    "fixed_min": 152
+   },
+   {
+    "day": "2012-10-29",
+    "kettle_min": 222,
+    "fixed_min": 120
+   },
+   {
+    "day": "2012-10-31",
+    "kettle_min": 222,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-11-01",
+    "kettle_min": 222,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-11-02",
+    "kettle_min": 262,
+    "fixed_min": 240
+   },
+   {
+    "day": "2012-11-03",
+    "kettle_min": 213,
+    "fixed_min": 175
+   }
+  ],
+  "bathroom": [
+   {
+    "day": "2011-07-13",
+    "cut": "11:39",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-14",
+    "cut": "09:44",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-15",
+    "cut": "11:35",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-16",
+    "cut": "15:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-17",
+    "cut": "10:58",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-18",
+    "cut": "11:14",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-19",
+    "cut": "12:51",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-20",
+    "cut": "11:05",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-21",
+    "cut": "11:20",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-22",
+    "cut": "16:34",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-23",
+    "cut": "10:56",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-24",
+    "cut": "16:59",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-25",
+    "cut": "11:31",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-26",
+    "cut": "09:10",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-27",
+    "cut": "13:42",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-28",
+    "cut": "11:25",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-29",
+    "cut": "11:15",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-30",
+    "cut": "09:12",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-07-31",
+    "cut": "09:17",
+    "kettle_min": 71,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-01",
+    "cut": "09:21",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-02",
+    "cut": "14:06",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-03",
+    "cut": "09:14",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-04",
+    "cut": "13:42",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-05",
+    "cut": "09:28",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-06",
+    "cut": "09:14",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-07",
+    "cut": "13:27",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-08",
+    "cut": "14:57",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-09",
+    "cut": "16:41",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-10",
+    "cut": "10:46",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-11",
+    "cut": "13:56",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-12",
+    "cut": "09:20",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-13",
+    "cut": "09:12",
+    "kettle_min": null,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-14",
+    "cut": "09:02",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-15",
+    "cut": "16:43",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-16",
+    "cut": "09:14",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-17",
+    "cut": "09:54",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-18",
+    "cut": "13:13",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-19",
+    "cut": "09:08",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-20",
+    "cut": "15:29",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-21",
+    "cut": "09:08",
+    "kettle_min": 117,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-22",
+    "cut": "12:55",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-23",
+    "cut": "15:11",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-24",
+    "cut": "11:09",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-25",
+    "cut": "09:32",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-26",
+    "cut": "13:25",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-27",
+    "cut": "16:55",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-28",
+    "cut": "13:20",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-29",
+    "cut": "11:29",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-08-30",
+    "cut": "14:52",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-01",
+    "cut": "14:04",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-02",
+    "cut": "10:36",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-03",
+    "cut": "16:24",
+    "kettle_min": 126,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-04",
+    "cut": "09:01",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-05",
+    "cut": "14:59",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-06",
+    "cut": "09:56",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-07",
+    "cut": "13:34",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-08",
+    "cut": "14:46",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-09",
+    "cut": "13:25",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-10",
+    "cut": "16:40",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-11",
+    "cut": "12:17",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-12",
+    "cut": "10:34",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-13",
+    "cut": "15:26",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-14",
+    "cut": "09:51",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-15",
+    "cut": "09:43",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-16",
+    "cut": "09:26",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-17",
+    "cut": "09:45",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-18",
+    "cut": "13:20",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-19",
+    "cut": "09:24",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-20",
+    "cut": "13:20",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-21",
+    "cut": "10:02",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-22",
+    "cut": "16:14",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-23",
+    "cut": "15:39",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-24",
+    "cut": "16:45",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-25",
+    "cut": "13:37",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-26",
+    "cut": "13:01",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-27",
+    "cut": "15:12",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-28",
+    "cut": "10:35",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-29",
+    "cut": "15:19",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-09-30",
+    "cut": "09:23",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-01",
+    "cut": "10:42",
+    "kettle_min": 171,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-02",
+    "cut": "11:31",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-03",
+    "cut": "15:24",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-04",
+    "cut": "10:54",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-05",
+    "cut": "11:44",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-06",
+    "cut": "09:40",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-07",
+    "cut": "16:31",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-08",
+    "cut": "10:11",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-09",
+    "cut": "09:01",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-10",
+    "cut": "16:45",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-11",
+    "cut": "10:02",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-12",
+    "cut": "15:11",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-13",
+    "cut": "17:15",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-14",
+    "cut": "15:02",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-15",
+    "cut": "16:27",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-16",
+    "cut": "12:47",
+    "kettle_min": 133,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-17",
+    "cut": "11:33",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-18",
+    "cut": "15:27",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-19",
+    "cut": "11:29",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-20",
+    "cut": "16:19",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-21",
+    "cut": "14:14",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-22",
+    "cut": "13:02",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-23",
+    "cut": "12:59",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-24",
+    "cut": "10:48",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-25",
+    "cut": "16:18",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-26",
+    "cut": "11:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-27",
+    "cut": "11:24",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-28",
+    "cut": "11:32",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-29",
+    "cut": "12:45",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-30",
+    "cut": "09:02",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-10-31",
+    "cut": "11:50",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-01",
+    "cut": "13:13",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-02",
+    "cut": "16:34",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-03",
+    "cut": "12:41",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-04",
+    "cut": "11:20",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-05",
+    "cut": "16:32",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-06",
+    "cut": "16:48",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-07",
+    "cut": "15:20",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-08",
+    "cut": "09:32",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-09",
+    "cut": "10:38",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-10",
+    "cut": "17:13",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-11",
+    "cut": "13:24",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-12",
+    "cut": "09:25",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-13",
+    "cut": "13:42",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-14",
+    "cut": "09:20",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-15",
+    "cut": "13:05",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-16",
+    "cut": "09:24",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-17",
+    "cut": "11:32",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-11-18",
+    "cut": "10:42",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-03",
+    "cut": "15:17",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-04",
+    "cut": "13:48",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-05",
+    "cut": "16:30",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-06",
+    "cut": "13:46",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-07",
+    "cut": "16:08",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-08",
+    "cut": "17:11",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-09",
+    "cut": "10:56",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-10",
+    "cut": "13:19",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-11",
+    "cut": "13:44",
+    "kettle_min": 115,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-12",
+    "cut": "11:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-13",
+    "cut": "10:42",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-14",
+    "cut": "11:23",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-15",
+    "cut": "11:05",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-16",
+    "cut": "16:29",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-17",
+    "cut": "15:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-18",
+    "cut": "11:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-19",
+    "cut": "12:58",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-20",
+    "cut": "13:26",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-21",
+    "cut": "16:43",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-22",
+    "cut": "11:53",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-23",
+    "cut": "16:22",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-24",
+    "cut": "09:57",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-26",
+    "cut": "16:08",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-27",
+    "cut": "11:25",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-28",
+    "cut": "11:40",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-29",
+    "cut": "11:04",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-30",
+    "cut": "09:07",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2011-12-31",
+    "cut": "10:03",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-01",
+    "cut": "11:09",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-02",
+    "cut": "11:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-03",
+    "cut": "11:18",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-04",
+    "cut": "10:50",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-05",
+    "cut": "16:14",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-06",
+    "cut": "15:09",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-07",
+    "cut": "15:06",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-08",
+    "cut": "09:10",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-09",
+    "cut": "12:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-10",
+    "cut": "09:00",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-11",
+    "cut": "11:25",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-12",
+    "cut": "12:15",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-13",
+    "cut": "11:55",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-14",
+    "cut": "11:22",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-15",
+    "cut": "16:51",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-16",
+    "cut": "12:03",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-17",
+    "cut": "10:45",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-18",
+    "cut": "10:50",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-19",
+    "cut": "14:49",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-20",
+    "cut": "15:23",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-21",
+    "cut": "15:55",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-22",
+    "cut": "13:10",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-23",
+    "cut": "13:11",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-24",
+    "cut": "10:37",
+    "kettle_min": 79,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-25",
+    "cut": "13:41",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-26",
+    "cut": "10:26",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-27",
+    "cut": "16:32",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-28",
+    "cut": "15:58",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-29",
+    "cut": "16:11",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-30",
+    "cut": "11:47",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-01-31",
+    "cut": "12:07",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-01",
+    "cut": "10:24",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-02",
+    "cut": "12:37",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-03",
+    "cut": "09:55",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-04",
+    "cut": "15:51",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-05",
+    "cut": "12:47",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-06",
+    "cut": "10:14",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-07",
+    "cut": "09:10",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-08",
+    "cut": "10:20",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-09",
+    "cut": "10:25",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-10",
+    "cut": "11:33",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-11",
+    "cut": "14:39",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-12",
+    "cut": "12:42",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-13",
+    "cut": "12:47",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-14",
+    "cut": "16:08",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-15",
+    "cut": "11:22",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-16",
+    "cut": "10:53",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-17",
+    "cut": "09:10",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-18",
+    "cut": "15:55",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-19",
+    "cut": "10:19",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-20",
+    "cut": "09:42",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-21",
+    "cut": "13:20",
+    "kettle_min": 111,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-22",
+    "cut": "10:11",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-23",
+    "cut": "09:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-24",
+    "cut": "15:33",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-25",
+    "cut": "09:56",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-26",
+    "cut": "12:50",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-27",
+    "cut": "09:40",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-28",
+    "cut": "13:32",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-02-29",
+    "cut": "13:12",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-01",
+    "cut": "11:02",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-02",
+    "cut": "11:31",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-03",
+    "cut": "10:31",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-04",
+    "cut": "12:37",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-05",
+    "cut": "10:49",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-06",
+    "cut": "09:56",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-07",
+    "cut": "10:22",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-08",
+    "cut": "14:03",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-09",
+    "cut": "15:21",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-10",
+    "cut": "10:39",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-11",
+    "cut": "12:20",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-12",
+    "cut": "09:05",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-13",
+    "cut": "09:19",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-14",
+    "cut": "10:18",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-15",
+    "cut": "14:10",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-16",
+    "cut": "15:34",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-17",
+    "cut": "10:39",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-18",
+    "cut": "11:48",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-19",
+    "cut": "10:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-20",
+    "cut": "16:17",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-21",
+    "cut": "10:14",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-22",
+    "cut": "11:42",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-23",
+    "cut": "15:46",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-24",
+    "cut": "14:42",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-25",
+    "cut": "12:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-26",
+    "cut": "09:09",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-28",
+    "cut": "14:21",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-29",
+    "cut": "10:36",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-30",
+    "cut": "15:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-03-31",
+    "cut": "15:55",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-01",
+    "cut": "12:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-02",
+    "cut": "10:37",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-03",
+    "cut": "11:34",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-04",
+    "cut": "10:20",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-05",
+    "cut": "09:28",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-06",
+    "cut": "14:45",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-07",
+    "cut": "10:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-08",
+    "cut": "10:21",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-09",
+    "cut": "14:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-10",
+    "cut": "15:04",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-11",
+    "cut": "09:28",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-12",
+    "cut": "15:23",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-13",
+    "cut": "12:32",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-14",
+    "cut": "11:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-15",
+    "cut": "13:01",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-16",
+    "cut": "10:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-17",
+    "cut": "13:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-18",
+    "cut": "12:37",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-19",
+    "cut": "09:53",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-20",
+    "cut": "10:03",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-21",
+    "cut": "15:53",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-22",
+    "cut": "12:55",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-23",
+    "cut": "12:31",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-24",
+    "cut": "09:52",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-25",
+    "cut": "09:00",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-26",
+    "cut": "10:34",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-27",
+    "cut": "12:14",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-28",
+    "cut": "10:09",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-29",
+    "cut": "10:36",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-04-30",
+    "cut": "12:11",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-01",
+    "cut": "12:34",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-02",
+    "cut": "11:26",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-03",
+    "cut": "15:56",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-04",
+    "cut": "11:58",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-05",
+    "cut": "09:23",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-06",
+    "cut": "10:31",
+    "kettle_min": 73,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-07",
+    "cut": "09:33",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-08",
+    "cut": "12:03",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-09",
+    "cut": "14:48",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-10",
+    "cut": "12:23",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-11",
+    "cut": "12:29",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-12",
+    "cut": "10:15",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-13",
+    "cut": "12:30",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-14",
+    "cut": "14:53",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-15",
+    "cut": "09:02",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-16",
+    "cut": "15:04",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-17",
+    "cut": "13:50",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-18",
+    "cut": "14:56",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-19",
+    "cut": "15:51",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-20",
+    "cut": "10:39",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-21",
+    "cut": "10:06",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-22",
+    "cut": "13:58",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-23",
+    "cut": "12:33",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-24",
+    "cut": "09:58",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-25",
+    "cut": "15:33",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-26",
+    "cut": "10:28",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-27",
+    "cut": "11:19",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-28",
+    "cut": "15:54",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-29",
+    "cut": "10:13",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-30",
+    "cut": "09:19",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-05-31",
+    "cut": "15:12",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-01",
+    "cut": "14:36",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-02",
+    "cut": "12:49",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-03",
+    "cut": "12:37",
+    "kettle_min": 257,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-04",
+    "cut": "09:41",
+    "kettle_min": 134,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-05",
+    "cut": "09:54",
+    "kettle_min": 134,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-06",
+    "cut": "09:38",
+    "kettle_min": 134,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-07",
+    "cut": "10:01",
+    "kettle_min": 134,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-08",
+    "cut": "09:31",
+    "kettle_min": 50,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-09",
+    "cut": "10:05",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-10",
+    "cut": "10:30",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-11",
+    "cut": "15:49",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-12",
+    "cut": "09:19",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-13",
+    "cut": "10:58",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-14",
+    "cut": "16:04",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-15",
+    "cut": "15:19",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-16",
+    "cut": "15:22",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-17",
+    "cut": "11:50",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-20",
+    "cut": "17:38",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-21",
+    "cut": "13:17",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-22",
+    "cut": "15:15",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-23",
+    "cut": "11:04",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-24",
+    "cut": "10:17",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-25",
+    "cut": "09:01",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-26",
+    "cut": "09:33",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-27",
+    "cut": "15:57",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-28",
+    "cut": "14:21",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-29",
+    "cut": "16:00",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-06-30",
+    "cut": "10:45",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-01",
+    "cut": "12:44",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-02",
+    "cut": "11:30",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-03",
+    "cut": "16:03",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-04",
+    "cut": "12:16",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-05",
+    "cut": "09:32",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-06",
+    "cut": "09:43",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-07",
+    "cut": "10:40",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-08",
+    "cut": "10:56",
+    "kettle_min": 84,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-09",
+    "cut": "11:22",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-10",
+    "cut": "10:41",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-11",
+    "cut": "12:43",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-12",
+    "cut": "11:04",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-13",
+    "cut": "15:34",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-14",
+    "cut": "11:43",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-15",
+    "cut": "10:30",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-16",
+    "cut": "14:52",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-17",
+    "cut": "12:39",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-18",
+    "cut": "10:39",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-19",
+    "cut": "14:10",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-20",
+    "cut": "15:39",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-21",
+    "cut": "13:01",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-22",
+    "cut": "10:36",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-23",
+    "cut": "16:09",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-24",
+    "cut": "09:22",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-25",
+    "cut": "12:22",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-26",
+    "cut": "10:14",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-27",
+    "cut": "15:26",
+    "kettle_min": 63,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-28",
+    "cut": "11:26",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-29",
+    "cut": "10:39",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-30",
+    "cut": "15:35",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-07-31",
+    "cut": "10:08",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-01",
+    "cut": "14:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-02",
+    "cut": "09:08",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-03",
+    "cut": "09:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-04",
+    "cut": "09:46",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-05",
+    "cut": "12:50",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-06",
+    "cut": "12:16",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-07",
+    "cut": "11:42",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-08",
+    "cut": "15:04",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-09",
+    "cut": "09:44",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-10",
+    "cut": "09:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-11",
+    "cut": "12:05",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-12",
+    "cut": "12:26",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-13",
+    "cut": "15:03",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-14",
+    "cut": "13:03",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-15",
+    "cut": "15:41",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-16",
+    "cut": "11:17",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-17",
+    "cut": "16:14",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-18",
+    "cut": "10:16",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-19",
+    "cut": "10:22",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-20",
+    "cut": "14:30",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-21",
+    "cut": "09:07",
+    "kettle_min": 24,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-22",
+    "cut": "09:19",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-23",
+    "cut": "09:02",
+    "kettle_min": 33,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-24",
+    "cut": "10:46",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-25",
+    "cut": "13:06",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-26",
+    "cut": "10:26",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-27",
+    "cut": "12:42",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-28",
+    "cut": "09:09",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-29",
+    "cut": "09:13",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-30",
+    "cut": "16:09",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-08-31",
+    "cut": "14:06",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-01",
+    "cut": "15:00",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-02",
+    "cut": "15:29",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-03",
+    "cut": "15:52",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-04",
+    "cut": "12:21",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-05",
+    "cut": "10:10",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-06",
+    "cut": "13:32",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-07",
+    "cut": "14:24",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-08",
+    "cut": "10:50",
+    "kettle_min": 149,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-09",
+    "cut": "13:03",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-10",
+    "cut": "10:19",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-11",
+    "cut": "11:29",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-12",
+    "cut": "14:16",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-13",
+    "cut": "09:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-14",
+    "cut": "16:06",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-15",
+    "cut": "15:29",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-16",
+    "cut": "10:46",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-17",
+    "cut": "13:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-18",
+    "cut": "11:12",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-19",
+    "cut": "14:19",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-20",
+    "cut": "12:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-21",
+    "cut": "10:56",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-22",
+    "cut": "10:28",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-23",
+    "cut": "11:06",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-24",
+    "cut": "12:03",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-25",
+    "cut": "11:18",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-26",
+    "cut": "09:47",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-27",
+    "cut": "15:51",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-28",
+    "cut": "11:59",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-29",
+    "cut": "15:04",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-09-30",
+    "cut": "10:25",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-01",
+    "cut": "10:36",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-02",
+    "cut": "12:14",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-03",
+    "cut": "11:21",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-04",
+    "cut": "11:54",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-05",
+    "cut": "09:06",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-06",
+    "cut": "15:51",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-07",
+    "cut": "11:15",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-08",
+    "cut": "15:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-09",
+    "cut": "15:59",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-10",
+    "cut": "15:10",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-11",
+    "cut": "15:24",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-12",
+    "cut": "10:42",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-13",
+    "cut": "09:36",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-14",
+    "cut": "12:52",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-15",
+    "cut": "09:57",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-16",
+    "cut": "12:35",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-17",
+    "cut": "10:29",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-18",
+    "cut": "16:05",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-19",
+    "cut": "13:04",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-20",
+    "cut": "13:11",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-21",
+    "cut": "16:13",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-22",
+    "cut": "13:00",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-23",
+    "cut": "10:44",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-24",
+    "cut": "10:24",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-25",
+    "cut": "11:09",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-26",
+    "cut": "10:38",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-27",
+    "cut": "10:52",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-28",
+    "cut": "14:36",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-29",
+    "cut": "10:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-30",
+    "cut": "11:07",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-10-31",
+    "cut": "13:17",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-11-01",
+    "cut": "10:30",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-11-02",
+    "cut": "17:22",
+    "kettle_min": 45,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-11-03",
+    "cut": "13:10",
+    "kettle_min": 100,
+    "fixed_min": 180
+   },
+   {
+    "day": "2012-11-04",
+    "cut": "16:13",
+    "kettle_min": 100,
+    "fixed_min": 180
+   }
+  ]
+ }
+}

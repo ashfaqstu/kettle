@@ -1,0 +1,36 @@
+{
+  "home": "hh113",
+  "source": "CASAS labeled free-living data, Zenodo 15708568 (CC BY 4.0); 1 older adult living alone",
+  "days_evaluated": 464,
+  "learn_window_days": 28,
+  "REAL_ordinary_days": {
+    "kettle_alerts_per_14_days": 2.35,
+    "fixed_rule_alerts_per_14_days": 8.48,
+    "kettle_days_with_any_alert": 72,
+    "fixed_days_with_any_alert": 250
+  },
+  "SCRIPTED_no_activity_after_06_00": {
+    "kettle": {
+      "cases": 402,
+      "caught": 397,
+      "median_min_to_alert": 175
+    },
+    "fixed": {
+      "cases": 402,
+      "caught": 402,
+      "median_min_to_alert": 155
+    }
+  },
+  "SCRIPTED_nothing_after_daytime_bathroom_visit": {
+    "kettle": {
+      "cases": 462,
+      "caught": 461,
+      "median_min_to_alert": 79
+    },
+    "fixed": {
+      "cases": 462,
+      "caught": 462,
+      "median_min_to_alert": 180
+    }
+  }
+}

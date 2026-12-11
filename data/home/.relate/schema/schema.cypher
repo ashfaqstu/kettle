@@ -1,0 +1,1 @@
+CREATE VECTOR INDEX `day_shape` FOR (n:`Day`) ON (n.`shape`) OPTIONS {indexConfig: {`vector.default_search_expansion_factor`: 3.0,`vector.hnsw.ef_construction`: 100,`vector.hnsw.m`: 16,`vector.quantization.type`: 'BINARY',`vector.similarity_function`: 'COSINE'}};

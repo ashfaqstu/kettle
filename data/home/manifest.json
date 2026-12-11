@@ -1,0 +1,104 @@
+{
+  "format_version": 9,
+  "next_node_id": 267,
+  "next_rel_id": 693,
+  "checkpoint_lsn": 473,
+  "commit_ts": 473,
+  "node_parts": [
+    {
+      "path": "nodes/0-262144-92acdc5bf983bfbed38f34a31b8910fe.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 267,
+      "bytes": 72208
+    }
+  ],
+  "rel_parts": [
+    {
+      "path": "relationships/0-262144-49bd948fcfebbf2b5855b47bd13e780a.parquet",
+      "id_lo": 0,
+      "id_hi": 262144,
+      "rows": 693,
+      "bytes": 10082
+    }
+  ],
+  "bytes_per_node": 270.44194756554305,
+  "bytes_per_rel": 14.548340548340548,
+  "codec": "parquet",
+  "indexes": [
+    {
+      "name": "day_shape",
+      "label": "Day",
+      "property": "shape#VECTOR#day_shape"
+    }
+  ],
+  "constraints": [],
+  "theater": {
+    "databases": {
+      "neo4j": [
+        25,
+        false
+      ],
+      "system": [
+        25,
+        false
+      ],
+      "system_ontologies": [
+        25,
+        false
+      ]
+    },
+    "index_details": {
+      "day_shape": {
+        "kind": "Vector",
+        "relationship": false,
+        "labels": [
+          "Day"
+        ],
+        "properties": [
+          "shape"
+        ],
+        "with_properties": []
+      }
+    },
+    "index_options": {
+      "day_shape": {
+        "indexConfig": {
+          "t": "map",
+          "v": {
+            "vector.default_search_expansion_factor": {
+              "t": "float",
+              "v": 3.0
+            },
+            "vector.hnsw.ef_construction": {
+              "t": "int",
+              "v": 100
+            },
+            "vector.hnsw.m": {
+              "t": "int",
+              "v": 16
+            },
+            "vector.quantization.type": {
+              "t": "string",
+              "v": "BINARY"
+            },
+            "vector.similarity_function": {
+              "t": "string",
+              "v": "COSINE"
+            }
+          }
+        }
+      }
+    },
+    "graph_types": {},
+    "current_graph_type": {
+      "node_types": [],
+      "edge_types": [],
+      "constraints": [],
+      "drop_constraint_names": []
+    },
+    "derived_constraints": {}
+  },
+  "query_engine": "in-memory",
+  "write_engine": "local"
+}
