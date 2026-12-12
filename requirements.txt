@@ -3,3 +3,4 @@ fastapi==0.167.0
 uvicorn==0.56.0
 pytest==9.2.0
 opencv-python-headless==5.1.0.95
+imageio-ffmpeg==0.8.2

@@ -26,6 +26,11 @@ const km = m => m == null ? '' : m < 1000 ? `${m} m` : `${(m / 1000).toFixed(1)}
 
 function hero(st) {
   const c = st.case, active = c && c.state !== 'CLOSED';
+  if (!active && c && c.state === 'CLOSED') {
+    const by = c.outcome === 'resident_ok' ? 'Mum said she\'s fine.' : `${esc(c.claimed_by || '')} checked: ${esc(c.outcome || '')}.`;
+    return `<div class="hero ok"><div class="deco"></div><div class="deco2"></div><div class="mug">💚</div>
+      <span class="kicker">${ICON.shield} Checked</span><h1>Mum is<br>all right</h1><p>${by}</p></div>`;
+  }
   if (!active) {
     const ok = !!st.kitchen_at;
     return `<div class="hero ${ok ? 'ok' : 'wait'}"><div class="deco"></div><div class="deco2"></div><div class="mug">${ok ? '☕' : '🌙'}</div>

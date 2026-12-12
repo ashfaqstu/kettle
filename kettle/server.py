@@ -49,6 +49,22 @@ def try_board():
     return FileResponse(WEB / "try.html")
 
 
+@app.get("/video/{name}")
+def video_page(name: str):
+    return FileResponse(ROOT / "video" / (name if name.endswith(".html") else name + ".html"))
+
+
+@app.post("/api/cypher")
+async def cypher(body: dict):
+    """Read-only Cypher against the live store (for the video's 'Inside Relate' panel and for exploring)."""
+    import re
+    from .store import jsonable
+    if re.search(r"\b(CREATE|MERGE|SET|DELETE|REMOVE|DROP|LOAD|CALL|FOREACH|INSERT)\b", body["q"], re.I):
+        return {"error": "read-only: this endpoint only runs MATCH ... RETURN queries"}
+    rows = await asyncio.to_thread(engine.s.q, body["q"], body.get("p") or {})
+    return jsonable(rows)
+
+
 @app.get("/phone/{who}")
 def phone(who: str):
     return FileResponse(WEB / ("resident.html" if who == "mum" else "phone.html"))

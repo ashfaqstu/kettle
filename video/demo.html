@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="/static/style.css">
+<style>
+html,body{width:1920px;height:1080px;overflow:hidden;margin:0;background:var(--cream)}
+.steps{position:absolute;left:40px;right:40px;top:26px;display:flex;gap:10px}
+.st{flex:1;background:#fff;border-radius:999px;padding:14px 10px;text-align:center;font-weight:900;font-size:20px;color:#b7ad9c;border:3px solid var(--line);transition:all .3s}
+.st.done{background:var(--teal-2);color:var(--teal-d);border-color:var(--teal-2)}
+.st.now{background:var(--night);color:#fff;border-color:var(--night);transform:scale(1.04)}
+.phones{position:absolute;left:40px;top:110px;display:flex;gap:18px}
+.ph{width:330px;height:820px;background:var(--night);border-radius:40px;padding:8px}
+.ph iframe{width:390px;height:960px;border:0;border-radius:34px;transform:scale(.8256);transform-origin:0 0;background:var(--cream)}
+.ph .cap{color:#d8d0e4;text-align:center;font-weight:800;font-size:16px;margin-top:-150px}
+.relate{position:absolute;right:40px;top:110px;width:330px;height:900px;background:#1b1820;border-radius:30px;color:#e9e3f1;padding:22px;font:15px/1.45 Consolas,monospace;overflow:hidden}
+.relate h4{margin:0 0 10px;font:900 20px "Segoe UI",sans-serif;color:var(--amber)}
+.relate .q{color:#9fd8c5;white-space:pre-wrap;margin-bottom:10px}
+.relate .r{color:#fff;white-space:pre-wrap;background:#2a2531;border-radius:12px;padding:10px;margin-bottom:16px}
+.cap2{position:absolute;left:40px;right:410px;bottom:22px;text-align:center;font:900 30px "Segoe UI",sans-serif;color:var(--ink)}
+.badge{position:absolute;left:40px;bottom:80px;font-size:15px;color:var(--muted)}
+</style></head><body>
+<div class="steps" id="steps"></div>
+<div class="phones">
+  <div class="ph"><iframe src="/phone/mum"></iframe></div>
+  <div class="ph"><iframe src="/phone/nadia"></iframe></div>
+  <div class="ph"><iframe src="/phone/rahim"></iframe></div>
+  <div class="ph"><iframe src="/phone/sara"></iframe></div>
+</div>
+<div class="relate" id="relate"><h4>Inside Relate</h4></div>
+<div class="badge" id="badge"></div>
+<div class="cap2" id="cap"></div>
+<script>
+const STEPS = ['1 Sense', '2 Learn', '3 Watch', '4 Ask Mum', '5 Nearest key', '6 One goes', '7 Resolved'];
+window.setStep = (k, caption) => {
+  document.getElementById('steps').innerHTML = STEPS.map((s, i) => `<div class="st ${i < k ? 'done' : i === k ? 'now' : ''}">${s}</div>`).join('');
+  document.getElementById('cap').textContent = caption || '';
+};
+window.relate = (title, query, result) => {
+  const el = document.getElementById('relate');
+  el.innerHTML = `<h4>Inside Relate · ${title}</h4><div class="q">${query}</div><div class="r">${result}</div>`;
+};
+setStep(0, '');
+const es = new EventSource('/api/stream');
+es.onmessage = m => { const s = JSON.parse(m.data); document.getElementById('badge').textContent = (s.badge || '') + (s.now ? ' · ' + s.now : ''); };
+</script></body></html>

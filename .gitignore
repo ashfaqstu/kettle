@@ -12,3 +12,6 @@ spike/_diag_store/
 server.err
 server.out
 sensors.json
+video/raw/
+video/segments/
+video/concat.txt

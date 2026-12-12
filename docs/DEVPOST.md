@@ -14,6 +14,8 @@ If Mum doesn't make her morning tea, someone who loves her knows. Kettle learns 
 
 | File (in `docs/img/`) | Caption |
 |---|---|
+| `kettle-flow.gif` | The whole morning in 30 seconds: Mum is asked, the neighbour is asked, two people tap "I'm going", one goes |
+| `kettle-relate.gif` | End to end with "Inside Relate": the live Cypher behind each step |
 | `home.png` | Who's using Kettle? Mum, her son, the neighbour and her daughter each have their own screen |
 | `app-today.png` | Rahim's screen: Mum's morning is normal, kitchen at 07:03, usually around 07:10 |
 | `2-asking-mum-first.png` | Something is unusual: Kettle asks Mum first |
@@ -180,6 +182,17 @@ A mobile web app, installable to the home screen, with one screen per person:
 - **Nothing is deleted.** Every event, case and claim is append-only.
 - **Not a medical device.** Kettle doesn't detect falls; it notices when a day stops looking like hers, and it gets a person there.
 
+## Before and after
+
+| | Before Kettle | With Kettle |
+|---|---|---|
+| She falls | Waits for someone to notice; 80% of people alone never press the pendant | Her day stops looking like hers; Kettle notices from her own routine |
+| First contact | The daughter rings at 8 and gets no answer | Kettle asks **her** first; "I'm fine" ends it |
+| Who goes | A phone tree: whoever picks up, sometimes two people, sometimes nobody | The nearest person with a key who is available now, then the next; **exactly one** goes |
+| Why | "Something feels wrong" | "On 20 of the last 20 weekdays she was in the kitchen by 07:33" |
+| False alarms | A fixed rule: 8.48 per 2 weeks on a real home | Kettle: 2.35 per 2 weeks on the same days |
+| Afterwards | Nothing written down | Every step is a relationship in Relate, queryable live |
+
 ## Challenges we ran into
 
 - **Our first stillness model cried wolf 13.5 times per fortnight.** It used the 99th percentile of gaps between sensor events, which are seconds apart. Switching to *her longest quiet spell per room per day* brought it down to 2.35, below the fixed rule's 8.48.
@@ -237,7 +250,7 @@ relate, neo4j, cypher, python, fastapi, uvicorn, raspberry-pi, opencv, gpiozero,
 
 ## Try it out
 - GitHub: https://github.com/ashfaqstu/kettle
-- **[Video link]**
+- **[Video link: upload `video/kettle.mp4` after adding your footage]**
 
 ---
 
